@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:12:48.871Z",
+  "updated": "2026-11-28T22:30:41.967Z",
   "source": "fussball.de",
   "games": [
     {
@@ -52,23 +52,6 @@
       "teamName": "G1-Jugend",
       "isHome": false,
       "opponent": "DJK Spvgg. 07 Herten 1 - Kinderfestival"
-    },
-    {
-      "id": "02VSTQO28K000000VS5489BTVUKESBFG",
-      "date": "2026-06-11T17:45",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten 2",
-      "homeId": "02ROSFJKAG000000VS5489B1VVTMGKD4",
-      "away": "TSV Marl-Hüls U14 II",
-      "awayId": "02PN86601C000000VS5489B1VS5DN01P",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-2-tsv-marl-huels-u14-ii/-/spiel/02VSTQO28K000000VS5489BTVUKESBFG",
-      "hasScore": true,
-      "flag": null,
-      "team": "c2",
-      "teamName": "C2-Jugend",
-      "isHome": true,
-      "opponent": "TSV Marl-Hüls U14 II"
     },
     {
       "id": "02VSTQO2EC000000VS5489BTVUKESBFG",
@@ -513,23 +496,6 @@
       "opponent": "JSG Lembeck /​ Rhade /​ Deuten 2"
     },
     {
-      "id": "0320LHF6CC000000VS5489BUVSORQI22",
-      "date": "2026-09-12T13:15",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02TL40RILK000000VS5489BSVSKABKDB",
-      "away": "Wambeler SV",
-      "awayId": "01L6QRVFTO000000VV0AG811VS9BQ5HH",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-wambeler-sv/-/spiel/0320LHF6CC000000VS5489BUVSORQI22",
-      "hasScore": true,
-      "flag": null,
-      "team": "u15",
-      "teamName": "U15-Juniorinnen",
-      "isHome": true,
-      "opponent": "Wambeler SV"
-    },
-    {
       "id": "031R0UI55G000000VS5489BUVVE0O1R6",
       "date": "2026-09-12T15:00",
       "ageClass": null,
@@ -766,23 +732,6 @@
       "teamName": "E1-Jugend",
       "isHome": true,
       "opponent": "SV Adler Weseke"
-    },
-    {
-      "id": "031RH35JDO000000VS5489BUVVE0O1R6",
-      "date": "2026-09-19T13:30",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "away": "BWW Langenbochum D3",
-      "awayId": "02IKCKO5MS000000VS5489B2VVQ9C6A6",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-bww-langenbochum-d3/-/spiel/031RH35JDO000000VS5489BUVVE0O1R6",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": true,
-      "opponent": "BWW Langenbochum D3"
     },
     {
       "id": "031U68PKD0000000VS5489BUVSORQI22",
@@ -4863,6 +4812,23 @@
       "teamName": "U13-Juniorinnen",
       "isHome": true,
       "opponent": "SC Victoria Ickern"
+    },
+    {
+      "id": "031U64QBC8000000VS5489BUVSORQI22",
+      "date": "2027-03-13T13:30",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "SW Röllinghausen 9er",
+      "homeId": "02V3F9L8KK000000VS5489BRVUJAEF61",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02TL40RILK000000VS5489BSVSKABKDB",
+      "url": "https://www.fussball.de/spiel/sw-roellinghausen-9er-djk-spvgg-07-herten/-/spiel/031U64QBC8000000VS5489BUVSORQI22",
+      "hasScore": true,
+      "flag": null,
+      "team": "u15",
+      "teamName": "U15-Juniorinnen",
+      "isHome": false,
+      "opponent": "SW Röllinghausen 9er"
     },
     {
       "id": "031HRV32OG000000VS5489BTVSRD0UH9",
