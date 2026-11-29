@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:30:41.967Z",
+  "updated": "2026-11-29T14:15:31.073Z",
   "source": "fussball.de",
   "games": [
     {
@@ -630,23 +630,6 @@
       "teamName": "U11-Juniorinnen",
       "isHome": true,
       "opponent": "SF Stuckenbusch-Hochlarmark 2"
-    },
-    {
-      "id": "031OUUN8Q0000000VS5489BUVSV0FPBG",
-      "date": "2026-09-15T19:00",
-      "ageClass": null,
-      "competition": "Kreispokal",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "away": "Teut. SuS Waltrop",
-      "awayId": "011MIEU30C000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-teut-sus-waltrop/-/spiel/031OUUN8Q0000000VS5489BUVSV0FPBG",
-      "hasScore": true,
-      "flag": null,
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": true,
-      "opponent": "Teut. SuS Waltrop"
     },
     {
       "id": "2026-09-19T10:00-SF Stuckenbusch-Hochlarmark - Kinderfestival-DJK Spvgg. Herten 2",
@@ -3361,8 +3344,8 @@
       "away": "JSG Titania/​Grün-Weiß Erkenschwick",
       "awayId": "031BSGRO5K000000VS5489BSVU7CJV8J",
       "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-titania-gruen-weiss-erkenschwick/-/spiel/031QN48BIS000000VS5489BTVT8K11BC",
-      "hasScore": true,
-      "flag": null,
+      "hasScore": false,
+      "flag": "Abbruch",
       "team": "b",
       "teamName": "B-Jugend",
       "isHome": true,
