@@ -1,24 +1,7 @@
 {
-  "updated": "2026-11-29T22:41:06.911Z",
+  "updated": "2026-11-30T16:55:39.516Z",
   "source": "fussball.de",
   "games": [
-    {
-      "id": "030VIFHL7G000000VS5489BUVVARDA0V",
-      "date": "2026-05-30T10:45",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. 07 Herten 1",
-      "homeId": "01DTTGIQP0000000VV0AG811VTA8FO8N",
-      "away": "F.S.M. Gladbeck",
-      "awayId": "02UO6PIUPG000000VS5489BRVS0D3BPJ",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-1-fsm-gladbeck/-/spiel/030VIFHL7G000000VS5489BUVVARDA0V",
-      "hasScore": false,
-      "flag": "o.E.",
-      "team": "g1",
-      "teamName": "G1-Jugend",
-      "isHome": true,
-      "opponent": "F.S.M. Gladbeck"
-    },
     {
       "id": "2026-06-04T10:00-SG Lütgendortmund - Kinderfestival-DJK Spvgg. 07 Herten",
       "date": "2026-06-04T10:00",
@@ -579,6 +562,23 @@
       "teamName": "U11-Juniorinnen",
       "isHome": true,
       "opponent": "SF Stuckenbusch-Hochlarmark 2"
+    },
+    {
+      "id": "031OUUN8Q0000000VS5489BUVSV0FPBG",
+      "date": "2026-09-15T19:00",
+      "ageClass": null,
+      "competition": "Kreispokal",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "away": "Teut. SuS Waltrop",
+      "awayId": "011MIEU30C000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-teut-sus-waltrop/-/spiel/031OUUN8Q0000000VS5489BUVSV0FPBG",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": true,
+      "opponent": "Teut. SuS Waltrop"
     },
     {
       "id": "2026-09-19T10:00-SF Stuckenbusch-Hochlarmark - Kinderfestival-DJK Spvgg. Herten 2",
@@ -3267,23 +3267,6 @@
       "opponent": "SSV Buer 07/​28 -9er-"
     },
     {
-      "id": "031QN48BIS000000VS5489BTVT8K11BC",
-      "date": "2026-11-29T10:30",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "away": "JSG Titania/​Grün-Weiß Erkenschwick",
-      "awayId": "031BSGRO5K000000VS5489BSVU7CJV8J",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-titania-gruen-weiss-erkenschwick/-/spiel/031QN48BIS000000VS5489BTVT8K11BC",
-      "hasScore": false,
-      "flag": "Abbruch",
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": true,
-      "opponent": "JSG Titania/​Grün-Weiß Erkenschwick"
-    },
-    {
       "id": "031GB43GTO000000VS5489BTVVG7L386",
       "date": "2026-11-29T12:45",
       "ageClass": null,
@@ -3743,6 +3726,23 @@
       "opponent": "TSV Raesfeld 2"
     },
     {
+      "id": "031QN48BIS000000VS5489BTVT8K11BC",
+      "date": "2026-12-09T18:30",
+      "ageClass": null,
+      "competition": "Kreisliga C",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "away": "JSG Titania/​Grün-Weiß Erkenschwick",
+      "awayId": "031BSGRO5K000000VS5489BSVU7CJV8J",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-titania-gruen-weiss-erkenschwick/-/spiel/031QN48BIS000000VS5489BTVT8K11BC",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": true,
+      "opponent": "JSG Titania/​Grün-Weiß Erkenschwick"
+    },
+    {
       "id": "031RJ85RQ8000000VS5489BTVTPHHFPR",
       "date": "2026-12-11T18:00",
       "ageClass": null,
@@ -3982,7 +3982,7 @@
     },
     {
       "id": "0327RQM6OS000000VS5489BTVUCVBQ5B",
-      "date": "2026-12-19T13:00",
+      "date": "2026-12-19T13:15",
       "ageClass": null,
       "competition": "Kreisfreundschaftsspiele",
       "home": "VfL Grafenwald 9'er",
