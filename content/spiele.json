@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:53:04.682Z",
+  "updated": "2026-12-01T23:53:15.981Z",
   "source": "fussball.de",
   "games": [
     {
@@ -37,6 +37,23 @@
       "opponent": "DJK Spvgg. 07 Herten 1 - Kinderfestival"
     },
     {
+      "id": "02U3Q9UCGK000000VS5489BTVV378D77",
+      "date": "2026-06-13T09:00",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "SG Eintracht Gelsenkirchen 07/​12",
+      "homeId": "023O6C5PPG000000VS548984VVA56K3S",
+      "away": "DJK Spvgg. 07 Herten o.W.",
+      "awayId": "02PVSA03SK000000VS5489B1VTF0A3SN",
+      "url": "https://www.fussball.de/spiel/sg-eintracht-gelsenkirchen-07-12-djk-spvgg-07-herten-ow/-/spiel/02U3Q9UCGK000000VS5489BTVV378D77",
+      "hasScore": true,
+      "flag": null,
+      "team": "u13",
+      "teamName": "U13-Juniorinnen",
+      "isHome": false,
+      "opponent": "SG Eintracht Gelsenkirchen 07/​12"
+    },
+    {
       "id": "02VSTQO2EC000000VS5489BTVUKESBFG",
       "date": "2026-06-13T15:00",
       "ageClass": null,
@@ -52,23 +69,6 @@
       "teamName": "C2-Jugend",
       "isHome": false,
       "opponent": "SG Suderwich U15"
-    },
-    {
-      "id": "0314V736H0000000VS5489BTVU7GTVLE",
-      "date": "2026-06-18T17:30",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. Herten",
-      "homeId": "011MICSFPS000000VTVG0001VTR8C1K7",
-      "away": "SC Westfalia Herne II",
-      "awayId": "02M784KUOO000000VS5489B2VUHJA7LU",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-sc-westfalia-herne-ii/-/spiel/0314V736H0000000VS5489BTVU7GTVLE",
-      "hasScore": true,
-      "flag": null,
-      "team": "e1",
-      "teamName": "E1-Jugend",
-      "isHome": true,
-      "opponent": "SC Westfalia Herne II"
     },
     {
       "id": "2026-06-20T10:00-VfB Waltrop 2 - Kinderfestival-DJK Spvgg. 07 Herten 1",
@@ -428,6 +428,23 @@
       "opponent": "JSG Lembeck /​ Rhade /​ Deuten 2"
     },
     {
+      "id": "0320LHF6CC000000VS5489BUVSORQI22",
+      "date": "2026-09-12T13:15",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02TL40RILK000000VS5489BSVSKABKDB",
+      "away": "Wambeler SV",
+      "awayId": "01L6QRVFTO000000VV0AG811VS9BQ5HH",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-wambeler-sv/-/spiel/0320LHF6CC000000VS5489BUVSORQI22",
+      "hasScore": true,
+      "flag": null,
+      "team": "u15",
+      "teamName": "U15-Juniorinnen",
+      "isHome": true,
+      "opponent": "Wambeler SV"
+    },
+    {
       "id": "031R0UI55G000000VS5489BUVVE0O1R6",
       "date": "2026-09-12T15:00",
       "ageClass": null,
@@ -647,6 +664,23 @@
       "teamName": "E1-Jugend",
       "isHome": true,
       "opponent": "SV Adler Weseke"
+    },
+    {
+      "id": "031RH35JDO000000VS5489BUVVE0O1R6",
+      "date": "2026-09-19T13:30",
+      "ageClass": null,
+      "competition": "Kreisliga C",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "away": "BWW Langenbochum D3",
+      "awayId": "02IKCKO5MS000000VS5489B2VVQ9C6A6",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-bww-langenbochum-d3/-/spiel/031RH35JDO000000VS5489BUVVE0O1R6",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": true,
+      "opponent": "BWW Langenbochum D3"
     },
     {
       "id": "031U68PKD0000000VS5489BUVSORQI22",
@@ -3165,23 +3199,6 @@
       "opponent": "Sickingmühler SV 1"
     },
     {
-      "id": "031U68PKP4000000VS5489BUVSORQI22",
-      "date": "2026-11-28T10:30",
-      "ageClass": null,
-      "competition": "Kreisliga A",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02PVSA03SK000000VS5489B1VTF0A3SN",
-      "away": "VfL Grafenwald I",
-      "awayId": "02PVIOS94C000000VS5489B2VTB2M2VN",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-vfl-grafenwald-i/-/spiel/031U68PKP4000000VS5489BUVSORQI22",
-      "hasScore": false,
-      "flag": "Absetzung",
-      "team": "u13",
-      "teamName": "U13-Juniorinnen",
-      "isHome": true,
-      "opponent": "VfL Grafenwald I"
-    },
-    {
       "id": "031S71BT1G000000VS5489BTVTPHHFPR",
       "date": "2026-11-28T11:00",
       "ageClass": null,
@@ -3199,23 +3216,6 @@
       "opponent": "SV Vestia Disteln 1"
     },
     {
-      "id": "031RH35KU0000000VS5489BUVVE0O1R6",
-      "date": "2026-11-28T13:30",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "away": "JSG Lenkerbeck/​Fenerbahce D1",
-      "awayId": "02OUVMUPS8000000VS5489B1VV6PMIAF",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-lenkerbeck-fenerbahce-d1/-/spiel/031RH35KU0000000VS5489BUVVE0O1R6",
-      "hasScore": false,
-      "flag": "Ausfall",
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": true,
-      "opponent": "JSG Lenkerbeck/​Fenerbahce D1"
-    },
-    {
       "id": "031R0UI6QS000000VS5489BUVVE0O1R6",
       "date": "2026-11-28T15:00",
       "ageClass": null,
@@ -3231,23 +3231,6 @@
       "teamName": "C2-Jugend",
       "isHome": true,
       "opponent": "SV Vestia Disteln 2"
-    },
-    {
-      "id": "031U64QA78000000VS5489BUVSORQI22",
-      "date": "2026-11-28T17:00",
-      "ageClass": null,
-      "competition": "Kreisliga A",
-      "home": "SSV Buer 07/​28 -9er-",
-      "homeId": "02B9KIFFNS000000VS5489B2VSA89EN7",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02TL40RILK000000VS5489BSVSKABKDB",
-      "url": "https://www.fussball.de/spiel/ssv-buer-07-28-9%27er-djk-spvgg-07-herten/-/spiel/031U64QA78000000VS5489BUVSORQI22",
-      "hasScore": false,
-      "flag": "Absetzung",
-      "team": "u15",
-      "teamName": "U15-Juniorinnen",
-      "isHome": false,
-      "opponent": "SSV Buer 07/​28 -9er-"
     },
     {
       "id": "031GB43GTO000000VS5489BTVVG7L386",
@@ -3607,6 +3590,23 @@
       "opponent": "SV Schermbeck C2"
     },
     {
+      "id": "031J8JCGNC000000VS5489BTVSRD0UH9",
+      "date": "2026-12-06T12:00",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "1. FFC Recklinghausen II",
+      "homeId": "01LBB78FN0000000VV0AG811VT6A81R3",
+      "away": "DJK Spvgg. Herten III",
+      "awayId": "0319G6M39S000000VS5489BRVVNAT1LG",
+      "url": "https://www.fussball.de/spiel/1-ffc-recklinghausen-ii-djk-spvgg-herten-iii/-/spiel/031J8JCGNC000000VS5489BTVSRD0UH9",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-iii",
+      "teamName": "Frauen III",
+      "isHome": false,
+      "opponent": "1. FFC Recklinghausen II"
+    },
+    {
       "id": "031JR2DSLG000000VS5489BUVVKNMR0J",
       "date": "2026-12-06T12:15",
       "ageClass": null,
@@ -3622,23 +3622,6 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": true,
       "opponent": "SC Marl-Hamm II"
-    },
-    {
-      "id": "031J8JCGNC000000VS5489BTVSRD0UH9",
-      "date": "2026-12-06T13:00",
-      "ageClass": null,
-      "competition": "Kreisliga A",
-      "home": "1. FFC Recklinghausen II",
-      "homeId": "01LBB78FN0000000VV0AG811VT6A81R3",
-      "away": "DJK Spvgg. Herten III",
-      "awayId": "0319G6M39S000000VS5489BRVVNAT1LG",
-      "url": "https://www.fussball.de/spiel/1-ffc-recklinghausen-ii-djk-spvgg-herten-iii/-/spiel/031J8JCGNC000000VS5489BTVSRD0UH9",
-      "hasScore": true,
-      "flag": null,
-      "team": "frauen-iii",
-      "teamName": "Frauen III",
-      "isHome": false,
-      "opponent": "1. FFC Recklinghausen II"
     },
     {
       "id": "031GB43OV0000000VS5489BTVVG7L386",
@@ -3690,6 +3673,23 @@
       "teamName": "E2-Jugend",
       "isHome": false,
       "opponent": "FC 96 Recklinghausen 2"
+    },
+    {
+      "id": "031RH35KU0000000VS5489BUVVE0O1R6",
+      "date": "2026-12-08T17:30",
+      "ageClass": null,
+      "competition": "Kreisliga C",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "away": "JSG Lenkerbeck/​Fenerbahce D1",
+      "awayId": "02OUVMUPS8000000VS5489B1VV6PMIAF",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-lenkerbeck-fenerbahce-d1/-/spiel/031RH35KU0000000VS5489BUVVE0O1R6",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": true,
+      "opponent": "JSG Lenkerbeck/​Fenerbahce D1"
     },
     {
       "id": "031RJ85RDK000000VS5489BTVTPHHFPR",
@@ -3945,6 +3945,23 @@
       "teamName": "U13-Juniorinnen",
       "isHome": true,
       "opponent": "Viktoria Resse 9er"
+    },
+    {
+      "id": "031U68PKP4000000VS5489BUVSORQI22",
+      "date": "2026-12-19T09:45",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02PVSA03SK000000VS5489B1VTF0A3SN",
+      "away": "VfL Grafenwald I",
+      "awayId": "02PVIOS94C000000VS5489B2VTB2M2VN",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-vfl-grafenwald-i/-/spiel/031U68PKP4000000VS5489BUVSORQI22",
+      "hasScore": true,
+      "flag": null,
+      "team": "u13",
+      "teamName": "U13-Juniorinnen",
+      "isHome": true,
+      "opponent": "VfL Grafenwald I"
     },
     {
       "id": "2026-12-19T10:00-Kültürspor Datteln - Kinderfestival-DJK Spvgg. Herten 1",
@@ -4542,6 +4559,23 @@
       "opponent": "DJK SV GW Erkenschwick"
     },
     {
+      "id": "031U64QA78000000VS5489BUVSORQI22",
+      "date": "2027-02-20T11:00",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "SSV Buer 07/​28 -9er-",
+      "homeId": "02B9KIFFNS000000VS5489B2VSA89EN7",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02TL40RILK000000VS5489BSVSKABKDB",
+      "url": "https://www.fussball.de/spiel/ssv-buer-07-28-9%27er-djk-spvgg-07-herten/-/spiel/031U64QA78000000VS5489BUVSORQI22",
+      "hasScore": true,
+      "flag": null,
+      "team": "u15",
+      "teamName": "U15-Juniorinnen",
+      "isHome": false,
+      "opponent": "SSV Buer 07/​28 -9er-"
+    },
+    {
       "id": "031J8JCPBS000000VS5489BTVSRD0UH9",
       "date": "2027-02-21T10:45",
       "ageClass": null,
@@ -4814,23 +4848,6 @@
       "opponent": "SC Victoria Ickern"
     },
     {
-      "id": "031U64QBC8000000VS5489BUVSORQI22",
-      "date": "2027-03-13T13:30",
-      "ageClass": null,
-      "competition": "Kreisliga A",
-      "home": "SW Röllinghausen 9er",
-      "homeId": "02V3F9L8KK000000VS5489BRVUJAEF61",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02TL40RILK000000VS5489BSVSKABKDB",
-      "url": "https://www.fussball.de/spiel/sw-roellinghausen-9er-djk-spvgg-07-herten/-/spiel/031U64QBC8000000VS5489BUVSORQI22",
-      "hasScore": true,
-      "flag": null,
-      "team": "u15",
-      "teamName": "U15-Juniorinnen",
-      "isHome": false,
-      "opponent": "SW Röllinghausen 9er"
-    },
-    {
       "id": "031HRV32OG000000VS5489BTVSRD0UH9",
       "date": "2027-03-14T13:00",
       "ageClass": null,
@@ -5033,23 +5050,6 @@
       "teamName": "Frauen I",
       "isHome": true,
       "opponent": "TV Brechten"
-    },
-    {
-      "id": "031U68POMG000000VS5489BUVSORQI22",
-      "date": "2027-04-17T10:45",
-      "ageClass": null,
-      "competition": "Kreisliga A",
-      "home": "SSV Buer 07/​28 U13",
-      "homeId": "0257JGQD0K000000VS548984VS56IJGM",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02PVSA03SK000000VS5489B1VTF0A3SN",
-      "url": "https://www.fussball.de/spiel/ssv-buer-07-28-u13-djk-spvgg-07-herten/-/spiel/031U68POMG000000VS5489BUVSORQI22",
-      "hasScore": true,
-      "flag": null,
-      "team": "u13",
-      "teamName": "U13-Juniorinnen",
-      "isHome": false,
-      "opponent": "SSV Buer 07/​28 U13"
     },
     {
       "id": "031GB43MI8000000VS5489BTVVG7L386",
