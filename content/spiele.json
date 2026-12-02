@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:53:15.981Z",
+  "updated": "2026-12-02T13:53:34.831Z",
   "source": "fussball.de",
   "games": [
     {
@@ -817,6 +817,23 @@
       "teamName": "1. Herrenmannschaft",
       "isHome": false,
       "opponent": "ETG Recklinghausen"
+    },
+    {
+      "id": "031GB43IJS000000VS5489BTVVG7L386",
+      "date": "2026-09-20T15:15",
+      "ageClass": null,
+      "competition": "Landesliga",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MIBLQC8000000VTVG0001VTR8C1K7",
+      "away": "FC Fleckenberg/​Grafschaft",
+      "awayId": "0205JG0MDC000000VS548984VSUCHKOE",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-fc-fleckenberg-grafschaft/-/spiel/031GB43IJS000000VS5489BTVVG7L386",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-i",
+      "teamName": "Frauen I",
+      "isHome": true,
+      "opponent": "FC Fleckenberg/​Grafschaft"
     },
     {
       "id": "031P02HFM0000000VS5489BTVT8K11BC",
@@ -3233,23 +3250,6 @@
       "opponent": "SV Vestia Disteln 2"
     },
     {
-      "id": "031GB43GTO000000VS5489BTVVG7L386",
-      "date": "2026-11-29T12:45",
-      "ageClass": null,
-      "competition": "Landesliga",
-      "home": "SV Fortuna Freudenberg II",
-      "homeId": "012Q37T49K000000VV0AG811VVN6GICI",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MIBLQC8000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/sv-fortuna-freudenberg-ii-djk-spvgg-herten/-/spiel/031GB43GTO000000VS5489BTVVG7L386",
-      "hasScore": false,
-      "flag": "Absetzung",
-      "team": "frauen-i",
-      "teamName": "Frauen I",
-      "isHome": false,
-      "opponent": "SV Fortuna Freudenberg II"
-    },
-    {
       "id": "031JR2DA0G000000VS5489BUVVKNMR0J",
       "date": "2026-11-29T12:45",
       "ageClass": null,
@@ -3625,7 +3625,7 @@
     },
     {
       "id": "031GB43OV0000000VS5489BTVVG7L386",
-      "date": "2026-12-06T15:00",
+      "date": "2026-12-06T12:30",
       "ageClass": null,
       "competition": "Landesliga",
       "home": "SV Hohenlimburg",
@@ -3707,23 +3707,6 @@
       "teamName": "E1-Jugend",
       "isHome": false,
       "opponent": "TSV Raesfeld 2"
-    },
-    {
-      "id": "031QN48BIS000000VS5489BTVT8K11BC",
-      "date": "2026-12-09T18:30",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "away": "JSG Titania/​Grün-Weiß Erkenschwick",
-      "awayId": "031BSGRO5K000000VS5489BSVU7CJV8J",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-titania-gruen-weiss-erkenschwick/-/spiel/031QN48BIS000000VS5489BTVT8K11BC",
-      "hasScore": true,
-      "flag": null,
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": true,
-      "opponent": "JSG Titania/​Grün-Weiß Erkenschwick"
     },
     {
       "id": "031RJ85RQ8000000VS5489BTVTPHHFPR",
@@ -3979,6 +3962,23 @@
       "teamName": "F1-Jugend",
       "isHome": false,
       "opponent": "Kültürspor Datteln - Kinderfestival"
+    },
+    {
+      "id": "031QN48BIS000000VS5489BTVT8K11BC",
+      "date": "2026-12-19T11:00",
+      "ageClass": null,
+      "competition": "Kreisliga C",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "away": "JSG Titania/​Grün-Weiß Erkenschwick",
+      "awayId": "031BSGRO5K000000VS5489BSVU7CJV8J",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-titania-gruen-weiss-erkenschwick/-/spiel/031QN48BIS000000VS5489BTVT8K11BC",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": true,
+      "opponent": "JSG Titania/​Grün-Weiß Erkenschwick"
     },
     {
       "id": "0327RQM6OS000000VS5489BTVUCVBQ5B",
@@ -4472,6 +4472,23 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": true,
       "opponent": "SuS Hervest-Dorsten II"
+    },
+    {
+      "id": "031GB43GTO000000VS5489BTVVG7L386",
+      "date": "2027-02-07T12:45",
+      "ageClass": null,
+      "competition": "Landesliga",
+      "home": "SV Fortuna Freudenberg II",
+      "homeId": "012Q37T49K000000VV0AG811VVN6GICI",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MIBLQC8000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/sv-fortuna-freudenberg-ii-djk-spvgg-herten/-/spiel/031GB43GTO000000VS5489BTVVG7L386",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-i",
+      "teamName": "Frauen I",
+      "isHome": false,
+      "opponent": "SV Fortuna Freudenberg II"
     },
     {
       "id": "032PRF0R90000000VS5489BUVT7T9F23",
@@ -5050,23 +5067,6 @@
       "teamName": "Frauen I",
       "isHome": true,
       "opponent": "TV Brechten"
-    },
-    {
-      "id": "031GB43MI8000000VS5489BTVVG7L386",
-      "date": "2027-04-18T12:45",
-      "ageClass": null,
-      "competition": "Landesliga",
-      "home": "BSV Heeren 09/​24",
-      "homeId": "011MI9KTMO000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MIBLQC8000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/bsv-heeren-09-24-djk-spvgg-herten/-/spiel/031GB43MI8000000VS5489BTVVG7L386",
-      "hasScore": true,
-      "flag": null,
-      "team": "frauen-i",
-      "teamName": "Frauen I",
-      "isHome": false,
-      "opponent": "BSV Heeren 09/​24"
     }
   ]
 }
