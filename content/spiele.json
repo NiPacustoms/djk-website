@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:53:34.831Z",
+  "updated": "2026-12-03T05:00:40.685Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3233,23 +3233,6 @@
       "opponent": "SV Vestia Disteln 1"
     },
     {
-      "id": "031R0UI6QS000000VS5489BUVVE0O1R6",
-      "date": "2026-11-28T15:00",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten 2",
-      "homeId": "02ROSFJKAG000000VS5489B1VVTMGKD4",
-      "away": "SV Vestia Disteln 2",
-      "awayId": "01L9M7RKH4000000VV0AG811VS9BQ5HH",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-2-sv-vestia-disteln-2/-/spiel/031R0UI6QS000000VS5489BUVVE0O1R6",
-      "hasScore": false,
-      "flag": "Ausfall",
-      "team": "c2",
-      "teamName": "C2-Jugend",
-      "isHome": true,
-      "opponent": "SV Vestia Disteln 2"
-    },
-    {
       "id": "031JR2DA0G000000VS5489BUVVKNMR0J",
       "date": "2026-11-29T12:45",
       "ageClass": null,
@@ -3367,6 +3350,23 @@
       "teamName": "1. Herrenmannschaft",
       "isHome": true,
       "opponent": "DJK SV GW Erkenschwick"
+    },
+    {
+      "id": "2026-12-05T10:00-SV Vestia Disteln 2 - Kinderfestival-DJK Spvgg. 07 Herten 1",
+      "date": "2026-12-05T10:00",
+      "ageClass": null,
+      "competition": "Kinderfußball",
+      "home": "SV Vestia Disteln 2 - Kinderfestival",
+      "homeId": null,
+      "away": "DJK Spvgg. 07 Herten 1",
+      "awayId": "01DTTGIQP0000000VV0AG811VTA8FO8N",
+      "url": null,
+      "hasScore": true,
+      "flag": null,
+      "team": "g1",
+      "teamName": "G1-Jugend",
+      "isHome": false,
+      "opponent": "SV Vestia Disteln 2 - Kinderfestival"
     },
     {
       "id": "031S728E20000000VS5489BTVTPHHFPR",
@@ -3743,23 +3743,6 @@
       "opponent": "TSV Marl-Hüls V - Kinderfestival"
     },
     {
-      "id": "2026-12-12T10:00-SV Vestia Disteln 2 - Kinderfestival-DJK Spvgg. 07 Herten 1",
-      "date": "2026-12-12T10:00",
-      "ageClass": null,
-      "competition": "Kinderfußball",
-      "home": "SV Vestia Disteln 2 - Kinderfestival",
-      "homeId": null,
-      "away": "DJK Spvgg. 07 Herten 1",
-      "awayId": "01DTTGIQP0000000VV0AG811VTA8FO8N",
-      "url": null,
-      "hasScore": true,
-      "flag": null,
-      "team": "g1",
-      "teamName": "G1-Jugend",
-      "isHome": false,
-      "opponent": "SV Vestia Disteln 2 - Kinderfestival"
-    },
-    {
       "id": "031S728EB4000000VS5489BTVTPHHFPR",
       "date": "2026-12-12T10:00",
       "ageClass": null,
@@ -3996,6 +3979,23 @@
       "teamName": "U15-Juniorinnen",
       "isHome": false,
       "opponent": "VfL Grafenwald 9'er"
+    },
+    {
+      "id": "031R0UI6QS000000VS5489BUVVE0O1R6",
+      "date": "2026-12-19T15:00",
+      "ageClass": null,
+      "competition": "Kreisliga C",
+      "home": "DJK Spvgg. 07 Herten 2",
+      "homeId": "02ROSFJKAG000000VS5489B1VVTMGKD4",
+      "away": "SV Vestia Disteln 2",
+      "awayId": "01L9M7RKH4000000VV0AG811VS9BQ5HH",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-2-sv-vestia-disteln-2/-/spiel/031R0UI6QS000000VS5489BUVVE0O1R6",
+      "hasScore": true,
+      "flag": null,
+      "team": "c2",
+      "teamName": "C2-Jugend",
+      "isHome": true,
+      "opponent": "SV Vestia Disteln 2"
     },
     {
       "id": "032RRTLJA8000000VS5489BUVT9QCK2K",
