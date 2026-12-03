@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:00:40.685Z",
+  "updated": "2026-12-03T18:10:13.818Z",
   "source": "fussball.de",
   "games": [
     {
@@ -4591,6 +4591,23 @@
       "teamName": "U15-Juniorinnen",
       "isHome": false,
       "opponent": "SSV Buer 07/​28 -9er-"
+    },
+    {
+      "id": "032T24JCD0000000VS5489BUVSA3K24A",
+      "date": "2027-02-20T11:15",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "FC Frohlinde III",
+      "homeId": "02S42G2E6S000000VS5489B1VUCH2DCJ",
+      "away": "DJK Spvgg. Herten 3",
+      "awayId": "02RTDQFJAO000000VS5489B2VUMH0DRF",
+      "url": "https://www.fussball.de/spiel/fc-frohlinde-iii-djk-spvgg-herten-3/-/spiel/032T24JCD0000000VS5489BUVSA3K24A",
+      "hasScore": true,
+      "flag": null,
+      "team": "e3",
+      "teamName": "E3-Jugend",
+      "isHome": false,
+      "opponent": "FC Frohlinde III"
     },
     {
       "id": "031J8JCPBS000000VS5489BTVSRD0UH9",
