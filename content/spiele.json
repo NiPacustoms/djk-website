@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:10:13.818Z",
+  "updated": "2026-12-04T05:57:53.368Z",
   "source": "fussball.de",
   "games": [
     {
@@ -800,23 +800,6 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": false,
       "opponent": "FC RW Dorsten II"
-    },
-    {
-      "id": "031JTN40DS000000VS5489BUVVKNMR0J",
-      "date": "2026-09-20T15:00",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "ETG Recklinghausen",
-      "homeId": "02PS3KPG18000000VS5489B1VVQNIHJA",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/etg-recklinghausen-djk-spvgg-herten/-/spiel/031JTN40DS000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "ETG Recklinghausen"
     },
     {
       "id": "031GB43IJS000000VS5489BTVVG7L386",
@@ -4914,6 +4897,23 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": true,
       "opponent": "SC Herten II"
+    },
+    {
+      "id": "031JTN4DD0000000VS5489BUVVKNMR0J",
+      "date": "2027-03-14T15:00",
+      "ageClass": null,
+      "competition": "Kreisliga B",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "away": "TSV Westerholt",
+      "awayId": "02M6JRH6GC000000VS5489B2VUHJA7LU",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-tsv-westerholt/-/spiel/031JTN4DD0000000VS5489BUVVKNMR0J",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": true,
+      "opponent": "TSV Westerholt"
     },
     {
       "id": "031J8JCN28000000VS5489BTVSRD0UH9",
