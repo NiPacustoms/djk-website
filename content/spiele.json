@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:22:07.407Z",
+  "updated": "2026-12-05T22:43:00.378Z",
   "source": "fussball.de",
   "games": [
     {
@@ -20,23 +20,6 @@
       "opponent": "DJK Spvgg. 07 Herten 1 - Kinderfestival"
     },
     {
-      "id": "02VSTQO2EC000000VS5489BTVUKESBFG",
-      "date": "2026-06-13T15:00",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "SG Suderwich U15",
-      "homeId": "02IM0S45A4000000VS5489B1VSO9MMK0",
-      "away": "DJK Spvgg. 07 Herten 2",
-      "awayId": "02ROSFJKAG000000VS5489B1VVTMGKD4",
-      "url": "https://www.fussball.de/spiel/sg-suderwich-u15-djk-spvgg-07-herten-2/-/spiel/02VSTQO2EC000000VS5489BTVUKESBFG",
-      "hasScore": true,
-      "flag": null,
-      "team": "c2",
-      "teamName": "C2-Jugend",
-      "isHome": false,
-      "opponent": "SG Suderwich U15"
-    },
-    {
       "id": "2026-06-20T10:00-VfB Waltrop 2 - Kinderfestival-DJK Spvgg. 07 Herten 1",
       "date": "2026-06-20T10:00",
       "ageClass": null,
@@ -52,23 +35,6 @@
       "teamName": "G1-Jugend",
       "isHome": false,
       "opponent": "VfB Waltrop 2 - Kinderfestival"
-    },
-    {
-      "id": "2026-06-20T10:00-VfL Grafenwald - Kinderfestival-DJK Spvgg. 07 Herten o.W.",
-      "date": "2026-06-20T10:00",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "VfL Grafenwald - Kinderfestival",
-      "homeId": null,
-      "away": "DJK Spvgg. 07 Herten o.W.",
-      "awayId": "02O7HBSHVG000000VS5489B2VU92J92M",
-      "url": null,
-      "hasScore": true,
-      "flag": null,
-      "team": "u11",
-      "teamName": "U11-Juniorinnen",
-      "isHome": false,
-      "opponent": "VfL Grafenwald - Kinderfestival"
     },
     {
       "id": "02VSTQO2NO000000VS5489BTVUKESBFG",
@@ -103,23 +69,6 @@
       "teamName": "U9-Juniorinnen",
       "isHome": false,
       "opponent": "TuS Eichlinghofen - Kinderfestival"
-    },
-    {
-      "id": "031BDIEPIC000000VS5489BTVUS470OH",
-      "date": "2026-07-04T15:46",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02PNTF93IC000000VS5489B2VT4FEOV2",
-      "away": "SV Vestia Disteln",
-      "awayId": "011KA0834S000000VTVG0001VS4H6QDQ",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sv-vestia-disteln/-/spiel/031BDIEPIC000000VS5489BTVUS470OH",
-      "hasScore": true,
-      "flag": null,
-      "team": "c1",
-      "teamName": "C1-Jugend",
-      "isHome": true,
-      "opponent": "SV Vestia Disteln"
     },
     {
       "id": "031E2J8SH8000000VS5489BUVUR5FS5A",
@@ -343,23 +292,6 @@
       "opponent": "SV Vestia Disteln 2 - Kinderfestival"
     },
     {
-      "id": "0320LHF6CC000000VS5489BUVSORQI22",
-      "date": "2026-09-12T13:15",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02TL40RILK000000VS5489BSVSKABKDB",
-      "away": "Wambeler SV",
-      "awayId": "01L6QRVFTO000000VV0AG811VS9BQ5HH",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-wambeler-sv/-/spiel/0320LHF6CC000000VS5489BUVSORQI22",
-      "hasScore": true,
-      "flag": null,
-      "team": "u15",
-      "teamName": "U15-Juniorinnen",
-      "isHome": true,
-      "opponent": "Wambeler SV"
-    },
-    {
       "id": "031R0UI55G000000VS5489BUVVE0O1R6",
       "date": "2026-09-12T15:00",
       "ageClass": null,
@@ -479,23 +411,6 @@
       "opponent": "SF Stuckenbusch-Hochlarmark 2"
     },
     {
-      "id": "031OUUN8Q0000000VS5489BUVSV0FPBG",
-      "date": "2026-09-15T19:00",
-      "ageClass": null,
-      "competition": "Kreispokal",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "away": "Teut. SuS Waltrop",
-      "awayId": "011MIEU30C000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-teut-sus-waltrop/-/spiel/031OUUN8Q0000000VS5489BUVSV0FPBG",
-      "hasScore": true,
-      "flag": null,
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": true,
-      "opponent": "Teut. SuS Waltrop"
-    },
-    {
       "id": "032007OL0K000000VS5489BTVT7QHFUC",
       "date": "2026-09-19T10:30",
       "ageClass": null,
@@ -562,23 +477,6 @@
       "teamName": "E1-Jugend",
       "isHome": true,
       "opponent": "SV Adler Weseke"
-    },
-    {
-      "id": "031RH35JDO000000VS5489BUVVE0O1R6",
-      "date": "2026-09-19T13:30",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "away": "BWW Langenbochum D3",
-      "awayId": "02IKCKO5MS000000VS5489B2VVQ9C6A6",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-bww-langenbochum-d3/-/spiel/031RH35JDO000000VS5489BUVVE0O1R6",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": true,
-      "opponent": "BWW Langenbochum D3"
     },
     {
       "id": "031U68PKD0000000VS5489BUVSORQI22",
@@ -3811,6 +3709,23 @@
       "opponent": "JSG Titania/​Grün-Weiß Erkenschwick"
     },
     {
+      "id": "032QPVO2I0000000VS5489BTVTGPOAEA",
+      "date": "2026-12-19T13:00",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "away": "SG Coesfeld 06",
+      "awayId": "011MIB0D6O000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sg-coesfeld-06/-/spiel/032QPVO2I0000000VS5489BTVTGPOAEA",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": true,
+      "opponent": "SG Coesfeld 06"
+    },
+    {
       "id": "0327RQM6OS000000VS5489BTVUCVBQ5B",
       "date": "2026-12-19T13:15",
       "ageClass": null,
@@ -3828,6 +3743,23 @@
       "opponent": "VfL Grafenwald 9'er"
     },
     {
+      "id": "032QPVO2J4000000VS5489BTVTGPOAEA",
+      "date": "2026-12-19T14:00",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "away": "SV Schermbeck D2 Rot",
+      "awayId": "02T8OOBOHG000000VS5489BRVTHNGU03",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sv-schermbeck-d2/-/spiel/032QPVO2J4000000VS5489BTVTGPOAEA",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": true,
+      "opponent": "SV Schermbeck D2 Rot"
+    },
+    {
       "id": "031R0UI6QS000000VS5489BUVVE0O1R6",
       "date": "2026-12-19T15:00",
       "ageClass": null,
@@ -3843,6 +3775,23 @@
       "teamName": "C2-Jugend",
       "isHome": true,
       "opponent": "SV Vestia Disteln 2"
+    },
+    {
+      "id": "032QPVO2KC000000VS5489BTVTGPOAEA",
+      "date": "2026-12-19T15:30",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "TuS Eving Lindenhorst II",
+      "homeId": "02PRDNJVFO000000VS5489B1VVQNIHJA",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "url": "https://www.fussball.de/spiel/tus-eving-lindenhorst-ii-djk-spvgg-07-herten/-/spiel/032QPVO2KC000000VS5489BTVTGPOAEA",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": false,
+      "opponent": "TuS Eving Lindenhorst II"
     },
     {
       "id": "032RRTLJA8000000VS5489BUVT9QCK2K",
@@ -4778,6 +4727,23 @@
       "teamName": "U13-Juniorinnen",
       "isHome": true,
       "opponent": "SC Victoria Ickern"
+    },
+    {
+      "id": "031U64QBC8000000VS5489BUVSORQI22",
+      "date": "2027-03-13T13:30",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "SW Röllinghausen 9er",
+      "homeId": "02V3F9L8KK000000VS5489BRVUJAEF61",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02TL40RILK000000VS5489BSVSKABKDB",
+      "url": "https://www.fussball.de/spiel/sw-roellinghausen-9er-djk-spvgg-07-herten/-/spiel/031U64QBC8000000VS5489BUVSORQI22",
+      "hasScore": true,
+      "flag": null,
+      "team": "u15",
+      "teamName": "U15-Juniorinnen",
+      "isHome": false,
+      "opponent": "SW Röllinghausen 9er"
     },
     {
       "id": "031HRV32OG000000VS5489BTVSRD0UH9",
