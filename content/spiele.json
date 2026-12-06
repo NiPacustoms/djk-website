@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-05T22:43:00.378Z",
+  "updated": "2026-12-06T14:25:27.139Z",
   "source": "fussball.de",
   "games": [
-    {
-      "id": "2026-06-06T10:00-DJK Spvgg. 07 Herten 1 - Kinderfestival-DJK Spvgg. 07 Herten 1",
-      "date": "2026-06-06T10:00",
-      "ageClass": null,
-      "competition": "Kinderfußball",
-      "home": "DJK Spvgg. 07 Herten 1 - Kinderfestival",
-      "homeId": null,
-      "away": "DJK Spvgg. 07 Herten 1",
-      "awayId": "01DTTGIQP0000000VV0AG811VTA8FO8N",
-      "url": null,
-      "hasScore": true,
-      "flag": null,
-      "team": "g1",
-      "teamName": "G1-Jugend",
-      "isHome": false,
-      "opponent": "DJK Spvgg. 07 Herten 1 - Kinderfestival"
-    },
     {
       "id": "2026-06-20T10:00-VfB Waltrop 2 - Kinderfestival-DJK Spvgg. 07 Herten 1",
       "date": "2026-06-20T10:00",
@@ -120,23 +103,6 @@
       "teamName": "G1-Jugend",
       "isHome": false,
       "opponent": "Arminia Hassel"
-    },
-    {
-      "id": "031J8JCFMS000000VS5489BTVSRD0UH9",
-      "date": "2026-08-30T17:00",
-      "ageClass": null,
-      "competition": "Kreisliga A",
-      "home": "SV Westerholt 14/​19",
-      "homeId": "031BEOG768000000VS5489BSVU7CJV8J",
-      "away": "DJK Spvgg. Herten III",
-      "awayId": "0319G6M39S000000VS5489BRVVNAT1LG",
-      "url": "https://www.fussball.de/spiel/sv-westerholt-14-19-djk-spvgg-herten-iii/-/spiel/031J8JCFMS000000VS5489BTVSRD0UH9",
-      "hasScore": true,
-      "flag": null,
-      "team": "frauen-iii",
-      "teamName": "Frauen III",
-      "isHome": false,
-      "opponent": "SV Westerholt 14/​19"
     },
     {
       "id": "031K70HGFK000000VS5489BTVSRD0UH9",
@@ -358,23 +324,6 @@
       "teamName": "Frauen III",
       "isHome": false,
       "opponent": "FC Marl"
-    },
-    {
-      "id": "031JR2DDUO000000VS5489BUVVKNMR0J",
-      "date": "2026-09-13T13:00",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. Herten II",
-      "homeId": "02BMJEMP20000000VS5489B1VT2I63QP",
-      "away": "SuS Polsum 1927 II",
-      "awayId": "011MIC2BU0000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-ii-sus-polsum-1927-ii/-/spiel/031JR2DDUO000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "2-herrenmannschaft",
-      "teamName": "2. Herrenmannschaft",
-      "isHome": true,
-      "opponent": "SuS Polsum 1927 II"
     },
     {
       "id": "031HRV2U8S000000VS5489BTVSRD0UH9",
@@ -4848,6 +4797,23 @@
       "opponent": "VfL Grafenwald I"
     },
     {
+      "id": "031J8JCM9O000000VS5489BTVSRD0UH9",
+      "date": "2027-03-21T10:45",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "DJK Spvgg. Herten III",
+      "homeId": "0319G6M39S000000VS5489BRVVNAT1LG",
+      "away": "FC Marl",
+      "awayId": "01A8A64T5S000000VV0AG80NVTPF3GKI",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-iii-fc-marl/-/spiel/031J8JCM9O000000VS5489BTVSRD0UH9",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-iii",
+      "teamName": "Frauen III",
+      "isHome": true,
+      "opponent": "FC Marl"
+    },
+    {
       "id": "031HRV32IO000000VS5489BTVSRD0UH9",
       "date": "2027-03-21T12:45",
       "ageClass": null,
@@ -4914,6 +4880,23 @@
       "teamName": "Frauen I",
       "isHome": false,
       "opponent": "FC Fleckenberg/​Grafschaft"
+    },
+    {
+      "id": "031JR2DNQG000000VS5489BUVVKNMR0J",
+      "date": "2027-04-04T13:00",
+      "ageClass": null,
+      "competition": "Kreisliga C",
+      "home": "DJK Spvgg. Herten II",
+      "homeId": "02BMJEMP20000000VS5489B1VT2I63QP",
+      "away": "FC RW Dorsten II",
+      "awayId": "011KA0J4F0000000VTVG0001VS4H6QDQ",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-ii-fc-rw-dorsten-ii/-/spiel/031JR2DNQG000000VS5489BUVVKNMR0J",
+      "hasScore": true,
+      "flag": null,
+      "team": "2-herrenmannschaft",
+      "teamName": "2. Herrenmannschaft",
+      "isHome": true,
+      "opponent": "FC RW Dorsten II"
     },
     {
       "id": "031HRV31U8000000VS5489BTVSRD0UH9",
