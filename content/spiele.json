@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:25:27.139Z",
+  "updated": "2026-12-06T22:47:22.594Z",
   "source": "fussball.de",
   "games": [
     {
@@ -326,23 +326,6 @@
       "opponent": "FC Marl"
     },
     {
-      "id": "031HRV2U8S000000VS5489BTVSRD0UH9",
-      "date": "2026-09-13T15:00",
-      "ageClass": null,
-      "competition": "Bezirksliga",
-      "home": "SV Titania Erkenschwick",
-      "homeId": "011KA35J68000000VTVG0001VS4H6QDQ",
-      "away": "DJK Spvgg. Herten II",
-      "awayId": "02T6GQ5D04000000VS5489BSVTHE6UUT",
-      "url": "https://www.fussball.de/spiel/sv-titania-erkenschwick-djk-spvgg-herten-ii/-/spiel/031HRV2U8S000000VS5489BTVSRD0UH9",
-      "hasScore": true,
-      "flag": null,
-      "team": "frauen-ii",
-      "teamName": "Frauen II",
-      "isHome": false,
-      "opponent": "SV Titania Erkenschwick"
-    },
-    {
       "id": "031U7VKK7O000000VS5489BTVT7QHFUC",
       "date": "2026-09-15T17:15",
       "ageClass": null,
@@ -545,23 +528,6 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": false,
       "opponent": "FC RW Dorsten II"
-    },
-    {
-      "id": "031GB43IJS000000VS5489BTVVG7L386",
-      "date": "2026-09-20T15:15",
-      "ageClass": null,
-      "competition": "Landesliga",
-      "home": "DJK Spvgg. Herten",
-      "homeId": "011MIBLQC8000000VTVG0001VTR8C1K7",
-      "away": "FC Fleckenberg/​Grafschaft",
-      "awayId": "0205JG0MDC000000VS548984VSUCHKOE",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-fc-fleckenberg-grafschaft/-/spiel/031GB43IJS000000VS5489BTVVG7L386",
-      "hasScore": true,
-      "flag": null,
-      "team": "frauen-i",
-      "teamName": "Frauen I",
-      "isHome": true,
-      "opponent": "FC Fleckenberg/​Grafschaft"
     },
     {
       "id": "031P02HFM0000000VS5489BTVT8K11BC",
@@ -4933,6 +4899,23 @@
       "opponent": "SV Titania Erkenschwick"
     },
     {
+      "id": "031HRV31N8000000VS5489BTVSRD0UH9",
+      "date": "2027-04-11T12:45",
+      "ageClass": null,
+      "competition": "Bezirksliga",
+      "home": "DJK Spvgg. Herten II",
+      "homeId": "02T6GQ5D04000000VS5489BSVTHE6UUT",
+      "away": "TV Brechten II",
+      "awayId": "023VU4MSF8000000VS548985VV3HBH6M",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-ii-tv-brechten-ii/-/spiel/031HRV31N8000000VS5489BTVSRD0UH9",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-ii",
+      "teamName": "Frauen II",
+      "isHome": true,
+      "opponent": "TV Brechten II"
+    },
+    {
       "id": "031GB43N3S000000VS5489BTVVG7L386",
       "date": "2027-04-11T15:15",
       "ageClass": null,
@@ -4965,6 +4948,23 @@
       "teamName": "U13-Juniorinnen",
       "isHome": false,
       "opponent": "SSV Buer 07/​28 U13"
+    },
+    {
+      "id": "031GB43MI8000000VS5489BTVVG7L386",
+      "date": "2027-04-18T12:45",
+      "ageClass": null,
+      "competition": "Landesliga",
+      "home": "BSV Heeren 09/​24",
+      "homeId": "011MI9KTMO000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MIBLQC8000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/bsv-heeren-09-24-djk-spvgg-herten/-/spiel/031GB43MI8000000VS5489BTVVG7L386",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-i",
+      "teamName": "Frauen I",
+      "isHome": false,
+      "opponent": "BSV Heeren 09/​24"
     }
   ]
 }
