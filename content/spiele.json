@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:47:22.594Z",
+  "updated": "2026-12-07T16:59:36.350Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3322,16 +3322,16 @@
       "date": "2026-12-08T17:15",
       "ageClass": null,
       "competition": "Kreisliga C",
-      "home": "FC 96 Recklinghausen 2",
-      "homeId": "02KIDA6SOC000000VS5489B1VUKJSJD3",
-      "away": "DJK Spvgg. Herten 2",
-      "awayId": "02BBGIML30000000VS5489B2VVDBHQQ7",
-      "url": "https://www.fussball.de/spiel/fc-96-recklinghausen-2-djk-spvgg-herten-2/-/spiel/031RJAEO8S000000VS5489BTVTPHHFPR",
+      "home": "DJK Spvgg. Herten 2",
+      "homeId": "02BBGIML30000000VS5489B2VVDBHQQ7",
+      "away": "FC 96 Recklinghausen 2",
+      "awayId": "02KIDA6SOC000000VS5489B1VUKJSJD3",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-2-fc-96-recklinghausen-2/-/spiel/031RJAEO8S000000VS5489BTVTPHHFPR",
       "hasScore": true,
       "flag": null,
       "team": "e2",
       "teamName": "E2-Jugend",
-      "isHome": false,
+      "isHome": true,
       "opponent": "FC 96 Recklinghausen 2"
     },
     {
@@ -4338,6 +4338,23 @@
       "opponent": "DJK SV GW Erkenschwick"
     },
     {
+      "id": "032UCUMTAC000000VS5489BUVSA3K24A",
+      "date": "2027-02-14T15:15",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MIBLQC8000000VTVG0001VTR8C1K7",
+      "away": "TuS Gahlen",
+      "awayId": "01SJC7HBVO000000VS548984VT4EU5FS",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-tus-gahlen/-/spiel/032UCUMTAC000000VS5489BUVSA3K24A",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-i",
+      "teamName": "Frauen I",
+      "isHome": true,
+      "opponent": "TuS Gahlen"
+    },
+    {
       "id": "031U64QA78000000VS5489BUVSORQI22",
       "date": "2027-02-20T11:00",
       "ageClass": null,
@@ -4438,6 +4455,23 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": false,
       "opponent": "SuS Hervest-Dorsten II"
+    },
+    {
+      "id": "032UCUT6AO000000VS5489BUVSA3K24A",
+      "date": "2027-02-21T15:15",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MIBLQC8000000VTVG0001VTR8C1K7",
+      "away": "GW Hausdülmen",
+      "awayId": "011MIBN6E4000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-gw-hausduelmen/-/spiel/032UCUT6AO000000VS5489BUVSA3K24A",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-i",
+      "teamName": "Frauen I",
+      "isHome": true,
+      "opponent": "GW Hausdülmen"
     },
     {
       "id": "032QN338KC000000VS5489BUVU5G371E",
@@ -4916,23 +4950,6 @@
       "opponent": "TV Brechten II"
     },
     {
-      "id": "031GB43N3S000000VS5489BTVVG7L386",
-      "date": "2027-04-11T15:15",
-      "ageClass": null,
-      "competition": "Landesliga",
-      "home": "DJK Spvgg. Herten",
-      "homeId": "011MIBLQC8000000VTVG0001VTR8C1K7",
-      "away": "TV Brechten",
-      "awayId": "01DUNO89D4000000VV0AG811VTA8FO8N",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-tv-brechten/-/spiel/031GB43N3S000000VS5489BTVVG7L386",
-      "hasScore": true,
-      "flag": null,
-      "team": "frauen-i",
-      "teamName": "Frauen I",
-      "isHome": true,
-      "opponent": "TV Brechten"
-    },
-    {
       "id": "031U68POMG000000VS5489BUVSORQI22",
       "date": "2027-04-17T10:45",
       "ageClass": null,
@@ -4948,23 +4965,6 @@
       "teamName": "U13-Juniorinnen",
       "isHome": false,
       "opponent": "SSV Buer 07/​28 U13"
-    },
-    {
-      "id": "031GB43MI8000000VS5489BTVVG7L386",
-      "date": "2027-04-18T12:45",
-      "ageClass": null,
-      "competition": "Landesliga",
-      "home": "BSV Heeren 09/​24",
-      "homeId": "011MI9KTMO000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MIBLQC8000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/bsv-heeren-09-24-djk-spvgg-herten/-/spiel/031GB43MI8000000VS5489BTVVG7L386",
-      "hasScore": true,
-      "flag": null,
-      "team": "frauen-i",
-      "teamName": "Frauen I",
-      "isHome": false,
-      "opponent": "BSV Heeren 09/​24"
     }
   ]
 }
