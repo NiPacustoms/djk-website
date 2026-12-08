@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:59:36.350Z",
+  "updated": "2026-12-08T05:01:16.988Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3641,23 +3641,6 @@
       "opponent": "SG Coesfeld 06"
     },
     {
-      "id": "0327RQM6OS000000VS5489BTVUCVBQ5B",
-      "date": "2026-12-19T13:15",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "VfL Grafenwald 9'er",
-      "homeId": "031A9V0P2S000000VS5489BRVVNAT1LG",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02TL40RILK000000VS5489BSVSKABKDB",
-      "url": "https://www.fussball.de/spiel/vfl-grafenwald-9%27er-djk-spvgg-07-herten/-/spiel/0327RQM6OS000000VS5489BTVUCVBQ5B",
-      "hasScore": true,
-      "flag": null,
-      "team": "u15",
-      "teamName": "U15-Juniorinnen",
-      "isHome": false,
-      "opponent": "VfL Grafenwald 9'er"
-    },
-    {
       "id": "032QPVO2J4000000VS5489BTVTGPOAEA",
       "date": "2026-12-19T14:00",
       "ageClass": null,
@@ -4795,6 +4778,23 @@
       "teamName": "U13-Juniorinnen",
       "isHome": false,
       "opponent": "VfL Grafenwald I"
+    },
+    {
+      "id": "031U64QBJO000000VS5489BUVSORQI22",
+      "date": "2027-03-20T12:00",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "1. FFC Recklinghausen wC zg.",
+      "homeId": "011MI9QT4S000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02TL40RILK000000VS5489BSVSKABKDB",
+      "url": "https://www.fussball.de/spiel/1-ffc-recklinghausen-wc-djk-spvgg-07-herten/-/spiel/031U64QBJO000000VS5489BUVSORQI22",
+      "hasScore": false,
+      "flag": "Nichtantritt HEIM",
+      "team": "u15",
+      "teamName": "U15-Juniorinnen",
+      "isHome": false,
+      "opponent": "1. FFC Recklinghausen wC zg."
     },
     {
       "id": "031J8JCM9O000000VS5489BTVSRD0UH9",
