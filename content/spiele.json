@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:43:30.764Z",
+  "updated": "2026-12-09T01:52:25.785Z",
   "source": "fussball.de",
   "games": [
     {
@@ -564,23 +564,6 @@
       "opponent": "TuS Haltern am See 2"
     },
     {
-      "id": "0323C3GOH4000000VS5489BTVT7QHFUC",
-      "date": "2026-09-24T17:30",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "away": "FC Kickers Ückendorf",
-      "awayId": "02N25MIE4C000000VS5489B1VV4EJP38",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-fc-kickers-ueckendorf/-/spiel/0323C3GOH4000000VS5489BTVT7QHFUC",
-      "hasScore": false,
-      "flag": "Absetzung",
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": true,
-      "opponent": "FC Kickers Ückendorf"
-    },
-    {
       "id": "2026-09-26T09:00-Rot Weiß Unna - Kinderfestival-DJK Spvgg. 07 Herten",
       "date": "2026-09-26T09:00",
       "ageClass": null,
@@ -1004,23 +987,6 @@
       "teamName": "Frauen I",
       "isHome": true,
       "opponent": "BSV Heeren 09/​24"
-    },
-    {
-      "id": "0328ME4NP4000000VS5489BTVU989P58",
-      "date": "2026-10-07T17:00",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DSC Wanne-Eickel",
-      "homeId": "011MIEU3A0000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten 2",
-      "awayId": "02BBGIML30000000VS5489B2VVDBHQQ7",
-      "url": "https://www.fussball.de/spiel/dsc-wanne-eickel-djk-spvgg-herten-2/-/spiel/0328ME4NP4000000VS5489BTVU989P58",
-      "hasScore": true,
-      "flag": null,
-      "team": "e2",
-      "teamName": "E2-Jugend",
-      "isHome": false,
-      "opponent": "DSC Wanne-Eickel"
     },
     {
       "id": "031GJODQDG000000VS5489BTVVG7L386",
