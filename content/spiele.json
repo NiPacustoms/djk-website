@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:16:32.598Z",
+  "updated": "2026-12-10T20:53:09.219Z",
   "source": "fussball.de",
   "games": [
     {
@@ -409,6 +409,23 @@
       "teamName": "E3-Jugend",
       "isHome": true,
       "opponent": "SSC Recklinghausen e.V. 2"
+    },
+    {
+      "id": "031RJ85Q04000000VS5489BTVTPHHFPR",
+      "date": "2026-09-19T12:15",
+      "ageClass": null,
+      "competition": "Kreisliga C",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MICSFPS000000VTVG0001VTR8C1K7",
+      "away": "SV Adler Weseke",
+      "awayId": "011MIFCLT0000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-sv-adler-weseke/-/spiel/031RJ85Q04000000VS5489BTVTPHHFPR",
+      "hasScore": false,
+      "flag": "Absetzung",
+      "team": "e1",
+      "teamName": "E1-Jugend",
+      "isHome": true,
+      "opponent": "SV Adler Weseke"
     },
     {
       "id": "031U68PKD0000000VS5489BUVSORQI22",
@@ -3301,23 +3318,6 @@
       "opponent": "JSG Lenkerbeck/​Fenerbahce D1"
     },
     {
-      "id": "031RJ85RDK000000VS5489BTVTPHHFPR",
-      "date": "2026-12-09T17:45",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "TSV Raesfeld 2",
-      "homeId": "011MICFOJS000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MICSFPS000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/tsv-raesfeld-2-djk-spvgg-herten/-/spiel/031RJ85RDK000000VS5489BTVTPHHFPR",
-      "hasScore": true,
-      "flag": null,
-      "team": "e1",
-      "teamName": "E1-Jugend",
-      "isHome": false,
-      "opponent": "TSV Raesfeld 2"
-    },
-    {
       "id": "031RJ85RQ8000000VS5489BTVTPHHFPR",
       "date": "2026-12-11T18:00",
       "ageClass": null,
@@ -3480,8 +3480,8 @@
       "away": "SG DJK RW Hillen",
       "awayId": "0317USJ3DO000000VS5489BRVVV10ESU",
       "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sg-djk-rw-hillen/-/spiel/031QN48C5K000000VS5489BTVT8K11BC",
-      "hasScore": true,
-      "flag": null,
+      "hasScore": false,
+      "flag": "Nichtantritt GAST",
       "team": "b",
       "teamName": "B-Jugend",
       "isHome": true,
@@ -3520,6 +3520,23 @@
       "teamName": "U13-Juniorinnen",
       "isHome": true,
       "opponent": "Viktoria Resse 9er"
+    },
+    {
+      "id": "031RJ85RDK000000VS5489BTVTPHHFPR",
+      "date": "2026-12-16T17:45",
+      "ageClass": null,
+      "competition": "Kreisliga C",
+      "home": "TSV Raesfeld 2",
+      "homeId": "011MICFOJS000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MICSFPS000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/tsv-raesfeld-2-djk-spvgg-herten/-/spiel/031RJ85RDK000000VS5489BTVTPHHFPR",
+      "hasScore": true,
+      "flag": null,
+      "team": "e1",
+      "teamName": "E1-Jugend",
+      "isHome": false,
+      "opponent": "TSV Raesfeld 2"
     },
     {
       "id": "031SK6NE94000000VS5489BTVT7QHFUC",
@@ -3775,57 +3792,6 @@
       "teamName": "1. Herrenmannschaft",
       "isHome": true,
       "opponent": "SV Vestia Disteln"
-    },
-    {
-      "id": "032PPUAKS0000000VS5489BUVT7T9F23",
-      "date": "2026-12-30T09:30",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "away": "Teut. SuS Waltrop",
-      "awayId": "011MIEU30C000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-teut-sus-waltrop/-/spiel/032PPUAKS0000000VS5489BUVT7T9F23",
-      "hasScore": true,
-      "flag": null,
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": true,
-      "opponent": "Teut. SuS Waltrop"
-    },
-    {
-      "id": "032PPUAKR4000000VS5489BUVT7T9F23",
-      "date": "2026-12-30T10:30",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "away": "JSG Titania/​Grün-Weiß Erkenschwick",
-      "awayId": "031BSGRO5K000000VS5489BSVU7CJV8J",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-titania-gruen-weiss-erkenschwick/-/spiel/032PPUAKR4000000VS5489BUVT7T9F23",
-      "hasScore": true,
-      "flag": null,
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": true,
-      "opponent": "JSG Titania/​Grün-Weiß Erkenschwick"
-    },
-    {
-      "id": "032PPUAKTC000000VS5489BUVT7T9F23",
-      "date": "2026-12-30T11:45",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "VfB Waltrop 3",
-      "homeId": "02759MOBD4000000VS5489B1VSBHJ1NS",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "url": "https://www.fussball.de/spiel/vfb-waltrop-3-djk-spvgg-07-herten/-/spiel/032PPUAKTC000000VS5489BUVT7T9F23",
-      "hasScore": true,
-      "flag": null,
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": false,
-      "opponent": "VfB Waltrop 3"
     },
     {
       "id": "032PQEOL24000000VS5489BTVSIO88SN",
@@ -4353,6 +4319,23 @@
       "teamName": "Frauen I",
       "isHome": false,
       "opponent": "SV Fortuna Freudenberg II"
+    },
+    {
+      "id": "032VD046J0000000VS5489BUVVBS2TP8",
+      "date": "2027-02-07T15:00",
+      "ageClass": null,
+      "competition": "Bezirksfreundschaftsspiele",
+      "home": "DJK 1928 Vierlinden",
+      "homeId": "02TGT6HGS0000000VS5489BRVU522QNF",
+      "away": "DJK Spvgg. Herten II",
+      "awayId": "02T6GQ5D04000000VS5489BSVTHE6UUT",
+      "url": "https://www.fussball.de/spiel/djk-1928-vierlinden-djk-spvgg-herten-ii/-/spiel/032VD046J0000000VS5489BUVVBS2TP8",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-ii",
+      "teamName": "Frauen II",
+      "isHome": false,
+      "opponent": "DJK 1928 Vierlinden"
     },
     {
       "id": "032PRF0R90000000VS5489BUVT7T9F23",
@@ -4982,23 +4965,6 @@
       "teamName": "U13-Juniorinnen",
       "isHome": true,
       "opponent": "SV Titania Erkenschwick"
-    },
-    {
-      "id": "031HRV31N8000000VS5489BTVSRD0UH9",
-      "date": "2027-04-11T12:45",
-      "ageClass": null,
-      "competition": "Bezirksliga",
-      "home": "DJK Spvgg. Herten II",
-      "homeId": "02T6GQ5D04000000VS5489BSVTHE6UUT",
-      "away": "TV Brechten II",
-      "awayId": "023VU4MSF8000000VS548985VV3HBH6M",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-ii-tv-brechten-ii/-/spiel/031HRV31N8000000VS5489BTVSRD0UH9",
-      "hasScore": true,
-      "flag": null,
-      "team": "frauen-ii",
-      "teamName": "Frauen II",
-      "isHome": true,
-      "opponent": "TV Brechten II"
     },
     {
       "id": "031U68POMG000000VS5489BUVSORQI22",
