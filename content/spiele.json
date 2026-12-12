@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:58:00.077Z",
+  "updated": "2026-12-12T08:14:15.064Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3237,7 +3237,7 @@
       "date": "2026-12-06T12:30",
       "ageClass": null,
       "competition": "Landesliga",
-      "home": "SV Hohenlimburg",
+      "home": "SV Hohenlimburg zg.",
       "homeId": "016HATVODK000000VV0AG811VVBQE8G0",
       "away": "DJK Spvgg. Herten",
       "awayId": "011MIBLQC8000000VTVG0001VTR8C1K7",
@@ -3247,7 +3247,7 @@
       "team": "frauen-i",
       "teamName": "Frauen I",
       "isHome": false,
-      "opponent": "SV Hohenlimburg"
+      "opponent": "SV Hohenlimburg zg."
     },
     {
       "id": "031HRV33H8000000VS5489BTVSRD0UH9",
@@ -4302,6 +4302,23 @@
       "teamName": "E1-Jugend",
       "isHome": false,
       "opponent": "SC Schaffrath 59 e.V."
+    },
+    {
+      "id": "032VSD3F34000000VS5489BTVV2QLM6T",
+      "date": "2027-01-30T12:00",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "away": "SW Röllinghausen 4",
+      "awayId": "0318RPLLN8000000VS5489BRVVNAT1LG",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sw-roellinghausen-4/-/spiel/032VSD3F34000000VS5489BTVV2QLM6T",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": true,
+      "opponent": "SW Röllinghausen 4"
     },
     {
       "id": "032TJ441DO000000VS5489BTVV1E3JJR",
