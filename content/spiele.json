@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:14:15.064Z",
+  "updated": "2026-12-12T20:44:36.905Z",
   "source": "fussball.de",
   "games": [
     {
@@ -18,40 +18,6 @@
       "teamName": "G1-Jugend",
       "isHome": false,
       "opponent": "VfB Waltrop 2 - Kinderfestival"
-    },
-    {
-      "id": "2026-06-20T10:00-VfL Grafenwald - Kinderfestival-DJK Spvgg. 07 Herten o.W.",
-      "date": "2026-06-20T10:00",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "VfL Grafenwald - Kinderfestival",
-      "homeId": null,
-      "away": "DJK Spvgg. 07 Herten o.W.",
-      "awayId": "02O7HBSHVG000000VS5489B2VU92J92M",
-      "url": null,
-      "hasScore": true,
-      "flag": null,
-      "team": "u11",
-      "teamName": "U11-Juniorinnen",
-      "isHome": false,
-      "opponent": "VfL Grafenwald - Kinderfestival"
-    },
-    {
-      "id": "02VSTQO2NO000000VS5489BTVUKESBFG",
-      "date": "2026-06-27T15:00",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Sportfreunde Datteln 2",
-      "homeId": "02PVRUCS20000000VS5489B2VTB2M2VN",
-      "away": "DJK Spvgg. 07 Herten 2",
-      "awayId": "02ROSFJKAG000000VS5489B1VVTMGKD4",
-      "url": "https://www.fussball.de/spiel/djk-sportfreunde-datteln-2-djk-spvgg-07-herten-2/-/spiel/02VSTQO2NO000000VS5489BTVUKESBFG",
-      "hasScore": false,
-      "flag": "W",
-      "team": "c2",
-      "teamName": "C2-Jugend",
-      "isHome": false,
-      "opponent": "DJK Sportfreunde Datteln 2"
     },
     {
       "id": "2026-06-28T11:00-TuS Eichlinghofen - Kinderfestival-DJK Spvgg. 07 Herten",
@@ -292,23 +258,6 @@
       "opponent": "TSV Raesfeld 3"
     },
     {
-      "id": "031R0VMQ0S000000VS5489BUVVE0O1R6",
-      "date": "2026-09-12T15:00",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02PNTF93IC000000VS5489B2VT4FEOV2",
-      "away": "SC Herten 1932/​87",
-      "awayId": "031D1F1T14000000VS5489BSVU7CJV8J",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sc-herten-1932-87/-/spiel/031R0VMQ0S000000VS5489BUVVE0O1R6",
-      "hasScore": true,
-      "flag": null,
-      "team": "c1",
-      "teamName": "C1-Jugend",
-      "isHome": true,
-      "opponent": "SC Herten 1932/​87"
-    },
-    {
       "id": "02UVQT5PN4000000VS5489BTVTU47HH3",
       "date": "2026-09-12T15:30",
       "ageClass": null,
@@ -394,23 +343,6 @@
       "opponent": "SG Welper"
     },
     {
-      "id": "031RJD3RF8000000VS5489BTVTPHHFPR",
-      "date": "2026-09-19T12:15",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. Herten 3",
-      "homeId": "02RTDQFJAO000000VS5489B2VUMH0DRF",
-      "away": "SSC Recklinghausen e.V. 2",
-      "awayId": "01JEK3L6QS000000VV0AG80NVS0CRBO8",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-3-ssc-recklinghausen-ev-2/-/spiel/031RJD3RF8000000VS5489BTVTPHHFPR",
-      "hasScore": true,
-      "flag": null,
-      "team": "e3",
-      "teamName": "E3-Jugend",
-      "isHome": true,
-      "opponent": "SSC Recklinghausen e.V. 2"
-    },
-    {
       "id": "031U68PKD0000000VS5489BUVSORQI22",
       "date": "2026-09-19T13:30",
       "ageClass": null,
@@ -460,23 +392,6 @@
       "teamName": "U15-Juniorinnen",
       "isHome": false,
       "opponent": "FC Marl o.W."
-    },
-    {
-      "id": "031QN489S0000000VS5489BTVT8K11BC",
-      "date": "2026-09-20T10:30",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "away": "SW Meckinghoven -9er- zg.",
-      "awayId": "020DVP9N0C000000VS548985VU5O2O7T",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sw-meckinghoven--9er-/-/spiel/031QN489S0000000VS5489BTVT8K11BC",
-      "hasScore": false,
-      "flag": "Nichtantritt GAST",
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": true,
-      "opponent": "SW Meckinghoven -9er- zg."
     },
     {
       "id": "031J8JCEF8000000VS5489BTVSRD0UH9",
@@ -615,23 +530,6 @@
       "opponent": "TSV Marl-Hüls II - Kinderfestival"
     },
     {
-      "id": "031S728CG8000000VS5489BTVTPHHFPR",
-      "date": "2026-09-26T10:00",
-      "ageClass": null,
-      "competition": "Kinderfußball",
-      "home": "DJK Spvgg. Herten 2",
-      "homeId": "027MARR3AC000000VS5489B2VSOPA3SJ",
-      "away": "SC Marl-Hamm 46/​79",
-      "awayId": "02THH2JRCO000000VS5489BSVV70FR3C",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-2-sc-marl-hamm-46-79/-/spiel/031S728CG8000000VS5489BTVTPHHFPR",
-      "hasScore": false,
-      "flag": "o.E.",
-      "team": "f2",
-      "teamName": "F2-Jugend",
-      "isHome": true,
-      "opponent": "SC Marl-Hamm 46/​79"
-    },
-    {
       "id": "031RJD3RNK000000VS5489BTVTPHHFPR",
       "date": "2026-09-26T12:00",
       "ageClass": null,
@@ -681,23 +579,6 @@
       "teamName": "C2-Jugend",
       "isHome": false,
       "opponent": "Sickingmühler SV 1"
-    },
-    {
-      "id": "031RH35JJS000000VS5489BUVVE0O1R6",
-      "date": "2026-09-26T13:30",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK SV GW Erkenschwick 2",
-      "homeId": "02QJOPCEGG000000VS5489B1VUTHSI7G",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "url": "https://www.fussball.de/spiel/djk-sv-gw-erkenschwick-2-djk-spvgg-07-herten/-/spiel/031RH35JJS000000VS5489BUVVE0O1R6",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": false,
-      "opponent": "DJK SV GW Erkenschwick 2"
     },
     {
       "id": "031U68PKJC000000VS5489BUVSORQI22",
@@ -1514,23 +1395,6 @@
       "teamName": "C2-Jugend",
       "isHome": true,
       "opponent": "FC Marl"
-    },
-    {
-      "id": "032EHG2J48000000VS5489BTVU989P58",
-      "date": "2026-10-24T11:00",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "JSG Hullern Ahsen 1",
-      "homeId": "011MIACLL4000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten 1",
-      "awayId": "011MIDFOMK000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/jsg-hullern-ahsen-1-djk-spvgg-herten-1/-/spiel/032EHG2J48000000VS5489BTVU989P58",
-      "hasScore": false,
-      "flag": "o.E.",
-      "team": "f1",
-      "teamName": "F1-Jugend",
-      "isHome": false,
-      "opponent": "JSG Hullern Ahsen 1"
     },
     {
       "id": "0325LPEOKK000000VS5489BTVU3P34NI",
@@ -3345,7 +3209,7 @@
       "awayId": "027MARR3AC000000VS5489B2VSOPA3SJ",
       "url": "https://www.fussball.de/spiel/sv-westerholt-djk-spvgg-herten-2/-/spiel/031S728EB4000000VS5489BTVTPHHFPR",
       "hasScore": false,
-      "flag": null,
+      "flag": "o.E.",
       "team": "f2",
       "teamName": "F2-Jugend",
       "isHome": false,
@@ -3362,7 +3226,7 @@
       "awayId": "011MIDFOMK000000VTVG0001VTR8C1K7",
       "url": "https://www.fussball.de/spiel/vfb-huels-2-djk-spvgg-herten-1/-/spiel/031S71BTE4000000VS5489BTVTPHHFPR",
       "hasScore": false,
-      "flag": null,
+      "flag": "o.E.",
       "team": "f1",
       "teamName": "F1-Jugend",
       "isHome": false,
