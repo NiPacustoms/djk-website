@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:26:37.058Z",
+  "updated": "2026-12-14T22:36:42.145Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3311,7 +3311,7 @@
       "awayId": "0317USJ3DO000000VS5489BRVVV10ESU",
       "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sg-djk-rw-hillen/-/spiel/031QN48C5K000000VS5489BTVT8K11BC",
       "hasScore": false,
-      "flag": "Nichtantritt GAST",
+      "flag": "W",
       "team": "b",
       "teamName": "B-Jugend",
       "isHome": true,
@@ -3344,8 +3344,8 @@
       "away": "Viktoria Resse 9er",
       "awayId": "02SFNV4NN4000000VS5489B1VU836J1O",
       "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-viktoria-resse-9er/-/spiel/032JDDUD2G000000VS5489BUVSGKI48U",
-      "hasScore": true,
-      "flag": null,
+      "hasScore": false,
+      "flag": "Absetzung",
       "team": "u13",
       "teamName": "U13-Juniorinnen",
       "isHome": true,
@@ -4100,6 +4100,23 @@
       "opponent": "SV Titania Erkenschwick (DM)"
     },
     {
+      "id": "0330N0JHT0000000VS5489BUVVBS2TP8",
+      "date": "2027-01-30T10:30",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02PVSA03SK000000VS5489B1VTF0A3SN",
+      "away": "Viktoria Resse 9er",
+      "awayId": "02SFNV4NN4000000VS5489B1VU836J1O",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-viktoria-resse-9er/-/spiel/0330N0JHT0000000VS5489BUVVBS2TP8",
+      "hasScore": true,
+      "flag": null,
+      "team": "u13",
+      "teamName": "U13-Juniorinnen",
+      "isHome": true,
+      "opponent": "Viktoria Resse 9er"
+    },
+    {
       "id": "032TJ44184000000VS5489BTVV1E3JJR",
       "date": "2027-01-30T11:00",
       "ageClass": null,
@@ -4489,23 +4506,6 @@
       "teamName": "Frauen I",
       "isHome": true,
       "opponent": "GW Hausdülmen"
-    },
-    {
-      "id": "032QN338KC000000VS5489BUVU5G371E",
-      "date": "2027-02-27T11:00",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02PVSA03SK000000VS5489B1VTF0A3SN",
-      "away": "FC Schalke 04 (F11)",
-      "awayId": "02IHE5VHA0000000VS5489B1VUG7QVAU",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-fc-schalke-04-f11/-/spiel/032QN338KC000000VS5489BUVU5G371E",
-      "hasScore": true,
-      "flag": null,
-      "team": "u13",
-      "teamName": "U13-Juniorinnen",
-      "isHome": true,
-      "opponent": "FC Schalke 04 (F11)"
     },
     {
       "id": "032OTDGPH0000000VS5489BTVSIO88SN",
