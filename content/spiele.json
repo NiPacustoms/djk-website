@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:36:42.145Z",
+  "updated": "2026-12-15T12:41:06.136Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3675,25 +3675,8 @@
       "opponent": "Eintracht Ickern II/​U23"
     },
     {
-      "id": "032V3UFNK4000000VS5489BUVSA3K24A",
-      "date": "2026-12-30T18:45",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "DSC Wanne-Eickel",
-      "homeId": "011MI9I2BC000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/dsc-wanne-eickel-djk-spvgg-herten/-/spiel/032V3UFNK4000000VS5489BUVSA3K24A",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "DSC Wanne-Eickel"
-    },
-    {
       "id": "032V3UFNIC000000VS5489BUVSA3K24A",
-      "date": "2026-12-30T20:15",
+      "date": "2026-12-30T18:30",
       "ageClass": null,
       "competition": "Vereinsturnier",
       "home": "SSV Buer 07/​28",
@@ -3707,6 +3690,23 @@
       "teamName": "1. Herrenmannschaft",
       "isHome": false,
       "opponent": "SSV Buer 07/​28"
+    },
+    {
+      "id": "032V3UFNK4000000VS5489BUVSA3K24A",
+      "date": "2026-12-30T20:15",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "DSC Wanne-Eickel",
+      "homeId": "011MI9I2BC000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/dsc-wanne-eickel-djk-spvgg-herten/-/spiel/032V3UFNK4000000VS5489BUVSA3K24A",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": false,
+      "opponent": "DSC Wanne-Eickel"
     },
     {
       "id": "032V3UFNKO000000VS5489BUVSA3K24A",
@@ -3919,15 +3919,15 @@
       "competition": "Vereinsturnier",
       "home": "DJK Spvgg. 07 Herten",
       "homeId": "02PVSC93K4000000VS5489B1VTF0A3SN",
-      "away": "JSG Hellwrg Unna",
-      "awayId": null,
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-hellwrg-unna/-/spiel/032ULM9EQ4000000VS5489BTVVR6862L",
+      "away": "JSG Hellweg Unna",
+      "awayId": "032KAO9TEK000000VS5489BRVUHRCR4H",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-hellweg-unna/-/spiel/032ULM9EQ4000000VS5489BTVVR6862L",
       "hasScore": false,
       "flag": null,
       "team": "u9",
       "teamName": "U9-Juniorinnen",
       "isHome": true,
-      "opponent": "JSG Hellwrg Unna"
+      "opponent": "JSG Hellweg Unna"
     },
     {
       "id": "032ULM9ERK000000VS5489BTVVR6862L",
@@ -4253,23 +4253,6 @@
       "opponent": "SuS Hervest-Dorsten II"
     },
     {
-      "id": "031GB43GTO000000VS5489BTVVG7L386",
-      "date": "2027-02-07T12:45",
-      "ageClass": null,
-      "competition": "Landesliga",
-      "home": "SV Fortuna Freudenberg II",
-      "homeId": "012Q37T49K000000VV0AG811VVN6GICI",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MIBLQC8000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/sv-fortuna-freudenberg-ii-djk-spvgg-herten/-/spiel/031GB43GTO000000VS5489BTVVG7L386",
-      "hasScore": true,
-      "flag": null,
-      "team": "frauen-i",
-      "teamName": "Frauen I",
-      "isHome": false,
-      "opponent": "SV Fortuna Freudenberg II"
-    },
-    {
       "id": "032VD046J0000000VS5489BUVVBS2TP8",
       "date": "2027-02-07T15:00",
       "ageClass": null,
@@ -4557,6 +4540,23 @@
       "teamName": "Frauen III",
       "isHome": false,
       "opponent": "SV Schermbeck"
+    },
+    {
+      "id": "031GB43GTO000000VS5489BTVVG7L386",
+      "date": "2027-02-28T17:00",
+      "ageClass": null,
+      "competition": "Landesliga",
+      "home": "SV Fortuna Freudenberg II",
+      "homeId": "012Q37T49K000000VV0AG811VVN6GICI",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MIBLQC8000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/sv-fortuna-freudenberg-ii-djk-spvgg-herten/-/spiel/031GB43GTO000000VS5489BTVVG7L386",
+      "hasScore": true,
+      "flag": null,
+      "team": "frauen-i",
+      "teamName": "Frauen I",
+      "isHome": false,
+      "opponent": "SV Fortuna Freudenberg II"
     },
     {
       "id": "031U64QB2S000000VS5489BUVSORQI22",
