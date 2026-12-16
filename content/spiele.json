@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:41:06.136Z",
+  "updated": "2026-12-16T01:10:00.243Z",
   "source": "fussball.de",
   "games": [
     {
@@ -86,23 +86,6 @@
       "teamName": "G1-Jugend",
       "isHome": false,
       "opponent": "Arminia Hassel"
-    },
-    {
-      "id": "031K70HGFK000000VS5489BTVSRD0UH9",
-      "date": "2026-09-04T17:30",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02PVSA03SK000000VS5489B1VTF0A3SN",
-      "away": "SV Titania Erkenschwick",
-      "awayId": "02IK8M78H0000000VS5489B1VSO9MMK0",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sv-titania-erkenschwick/-/spiel/031K70HGFK000000VS5489BTVSRD0UH9",
-      "hasScore": true,
-      "flag": null,
-      "team": "u13",
-      "teamName": "U13-Juniorinnen",
-      "isHome": true,
-      "opponent": "SV Titania Erkenschwick"
     },
     {
       "id": "031UFTO114000000VS5489BTVT7QHFUC",
@@ -3675,25 +3658,8 @@
       "opponent": "Eintracht Ickern II/​U23"
     },
     {
-      "id": "032V3UFNIC000000VS5489BUVSA3K24A",
-      "date": "2026-12-30T18:30",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "SSV Buer 07/​28",
-      "homeId": "011MIDA70O000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/ssv-buer-07-28-djk-spvgg-herten/-/spiel/032V3UFNIC000000VS5489BUVSA3K24A",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "SSV Buer 07/​28"
-    },
-    {
       "id": "032V3UFNK4000000VS5489BUVSA3K24A",
-      "date": "2026-12-30T20:15",
+      "date": "2026-12-30T18:45",
       "ageClass": null,
       "competition": "Vereinsturnier",
       "home": "DSC Wanne-Eickel",
@@ -3707,6 +3673,23 @@
       "teamName": "1. Herrenmannschaft",
       "isHome": false,
       "opponent": "DSC Wanne-Eickel"
+    },
+    {
+      "id": "032V3UFNIC000000VS5489BUVSA3K24A",
+      "date": "2026-12-30T20:15",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "SSV Buer 07/​28",
+      "homeId": "011MIDA70O000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/ssv-buer-07-28-djk-spvgg-herten/-/spiel/032V3UFNIC000000VS5489BUVSA3K24A",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": false,
+      "opponent": "SSV Buer 07/​28"
     },
     {
       "id": "032V3UFNKO000000VS5489BUVSA3K24A",
@@ -4489,6 +4472,23 @@
       "teamName": "Frauen I",
       "isHome": true,
       "opponent": "GW Hausdülmen"
+    },
+    {
+      "id": "032QN338KC000000VS5489BUVU5G371E",
+      "date": "2027-02-27T11:00",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02PVSA03SK000000VS5489B1VTF0A3SN",
+      "away": "FC Schalke 04 (F11)",
+      "awayId": "02IHE5VHA0000000VS5489B1VUG7QVAU",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-fc-schalke-04-f11/-/spiel/032QN338KC000000VS5489BUVU5G371E",
+      "hasScore": true,
+      "flag": null,
+      "team": "u13",
+      "teamName": "U13-Juniorinnen",
+      "isHome": true,
+      "opponent": "FC Schalke 04 (F11)"
     },
     {
       "id": "032OTDGPH0000000VS5489BTVSIO88SN",
