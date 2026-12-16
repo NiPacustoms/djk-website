@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:58:48.160Z",
+  "updated": "2026-12-16T23:04:02.081Z",
   "source": "fussball.de",
   "games": [
     {
@@ -511,23 +511,6 @@
       "teamName": "E3-Jugend",
       "isHome": false,
       "opponent": "JSG Hullern Ahsen"
-    },
-    {
-      "id": "031RJ85Q2S000000VS5489BTVTPHHFPR",
-      "date": "2026-09-26T12:15",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "BVH Dorsten II",
-      "homeId": "011MI9O0GC000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MICSFPS000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/bvh-dorsten-ii-djk-spvgg-herten/-/spiel/031RJ85Q2S000000VS5489BTVTPHHFPR",
-      "hasScore": false,
-      "flag": "Absetzung",
-      "team": "e1",
-      "teamName": "E1-Jugend",
-      "isHome": false,
-      "opponent": "BVH Dorsten II"
     },
     {
       "id": "031R0UI5JG000000VS5489BUVVE0O1R6",
@@ -4268,6 +4251,23 @@
       "teamName": "U13-Juniorinnen",
       "isHome": true,
       "opponent": "ETB Schwarz-Weiß Essen"
+    },
+    {
+      "id": "0331AOGCEG000000VS5489BTVV2QLM6T",
+      "date": "2027-02-13T12:00",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MICSFPS000000VTVG0001VTR8C1K7",
+      "away": "BWW Langenbochum E3",
+      "awayId": "027OV215HK000000VS5489B1VTUKARPV",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-bww-langenbochum-e3/-/spiel/0331AOGCEG000000VS5489BTVV2QLM6T",
+      "hasScore": true,
+      "flag": null,
+      "team": "e1",
+      "teamName": "E1-Jugend",
+      "isHome": true,
+      "opponent": "BWW Langenbochum E3"
     },
     {
       "id": "032OTURF6S000000VS5489BTVSIO88SN",
