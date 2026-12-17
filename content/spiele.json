@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:41:07.452Z",
+  "updated": "2026-12-17T20:34:29.465Z",
   "source": "fussball.de",
   "games": [
     {
@@ -120,23 +120,6 @@
       "teamName": "U13-Juniorinnen",
       "isHome": false,
       "opponent": "TuS Eichlinghofen II"
-    },
-    {
-      "id": "031BRJ147C000000VS5489BUVUR5FS5A",
-      "date": "2026-09-05T12:30",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "TuS Eichlinghofen",
-      "homeId": "02EL2FUR8K000000VS5489B2VU47K6LH",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02O7HBSHVG000000VS5489B2VU92J92M",
-      "url": "https://www.fussball.de/spiel/tus-eichlinghofen-djk-spvgg-07-herten/-/spiel/031BRJ147C000000VS5489BUVUR5FS5A",
-      "hasScore": true,
-      "flag": null,
-      "team": "u11",
-      "teamName": "U11-Juniorinnen",
-      "isHome": false,
-      "opponent": "TuS Eichlinghofen"
     },
     {
       "id": "031QALKCAO000000VS5489BUVSV0FPBG",
