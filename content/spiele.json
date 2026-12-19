@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:31:31.515Z",
+  "updated": "2026-12-19T10:46:17.818Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3362,7 +3362,7 @@
       "awayId": "011MIDFOMK000000VTVG0001VTR8C1K7",
       "url": null,
       "hasScore": false,
-      "flag": null,
+      "flag": "o.E.",
       "team": "f1",
       "teamName": "F1-Jugend",
       "isHome": false,
