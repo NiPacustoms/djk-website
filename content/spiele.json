@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:46:17.818Z",
+  "updated": "2026-12-19T19:50:27.503Z",
   "source": "fussball.de",
   "games": [
     {
@@ -86,40 +86,6 @@
       "teamName": "G1-Jugend",
       "isHome": false,
       "opponent": "Arminia Hassel"
-    },
-    {
-      "id": "031UFTO114000000VS5489BTVT7QHFUC",
-      "date": "2026-09-05T10:45",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. 07 Herten 2",
-      "homeId": "02ROSFJKAG000000VS5489B1VVTMGKD4",
-      "away": "SC Weitmar 45 II",
-      "awayId": "011MI9I26C000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-2-sc-weitmar-45-ii/-/spiel/031UFTO114000000VS5489BTVT7QHFUC",
-      "hasScore": true,
-      "flag": null,
-      "team": "c2",
-      "teamName": "C2-Jugend",
-      "isHome": true,
-      "opponent": "SC Weitmar 45 II"
-    },
-    {
-      "id": "031CHIKKGO000000VS5489BTVUS470OH",
-      "date": "2026-09-05T11:00",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "TuS Eichlinghofen II",
-      "homeId": "02PQM0AFGC000000VS5489B1VVQNIHJA",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02PVSA03SK000000VS5489B1VTF0A3SN",
-      "url": "https://www.fussball.de/spiel/tus-eichlinghofen-ii-djk-spvgg-07-herten/-/spiel/031CHIKKGO000000VS5489BTVUS470OH",
-      "hasScore": true,
-      "flag": null,
-      "team": "u13",
-      "teamName": "U13-Juniorinnen",
-      "isHome": false,
-      "opponent": "TuS Eichlinghofen II"
     },
     {
       "id": "031QALKCAO000000VS5489BUVSV0FPBG",
@@ -324,23 +290,6 @@
       "teamName": "C2-Jugend",
       "isHome": true,
       "opponent": "VFB Hüls 3"
-    },
-    {
-      "id": "031U64Q8RS000000VS5489BUVSORQI22",
-      "date": "2026-09-19T15:00",
-      "ageClass": null,
-      "competition": "Kreisliga A",
-      "home": "FC Marl o.W.",
-      "homeId": "02O7I36BEK000000VS5489B2VU92J92M",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02TL40RILK000000VS5489BSVSKABKDB",
-      "url": "https://www.fussball.de/spiel/fc-marl-ow-djk-spvgg-07-herten/-/spiel/031U64Q8RS000000VS5489BUVSORQI22",
-      "hasScore": true,
-      "flag": null,
-      "team": "u15",
-      "teamName": "U15-Juniorinnen",
-      "isHome": false,
-      "opponent": "FC Marl o.W."
     },
     {
       "id": "031J8JCEF8000000VS5489BTVSRD0UH9",
@@ -649,23 +598,6 @@
       "opponent": "TV Brechten"
     },
     {
-      "id": "0323C41P14000000VS5489BTVT7QHFUC",
-      "date": "2026-10-01T17:30",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "away": "SC Westfalia Herne",
-      "awayId": "011MIBR5IG000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sc-westfalia-herne/-/spiel/0323C41P14000000VS5489BTVT7QHFUC",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": true,
-      "opponent": "SC Westfalia Herne"
-    },
-    {
       "id": "031SK6NF70000000VS5489BTVT7QHFUC",
       "date": "2026-10-03T12:15",
       "ageClass": null,
@@ -972,23 +904,6 @@
       "opponent": "1. FFC Recklinghausen wC zg."
     },
     {
-      "id": "031QN48ABK000000VS5489BTVT8K11BC",
-      "date": "2026-10-11T10:30",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "away": "VfB Hüls",
-      "awayId": "011MIB5LKC000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-vfb-huels/-/spiel/031QN48ABK000000VS5489BTVT8K11BC",
-      "hasScore": true,
-      "flag": null,
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": true,
-      "opponent": "VfB Hüls"
-    },
-    {
       "id": "031JR2DBVC000000VS5489BUVVKNMR0J",
       "date": "2026-10-11T13:00",
       "ageClass": null,
@@ -1074,23 +989,6 @@
       "opponent": "FC Marl"
     },
     {
-      "id": "032BF1QHH0000000VS5489BTVU989P58",
-      "date": "2026-10-15T18:00",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "SV Hansa Scholven",
-      "homeId": "01P0IK7PF0000000VV0AG811VUH9CH7C",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "url": "https://www.fussball.de/spiel/sv-hansa-scholven-djk-spvgg-07-herten/-/spiel/032BF1QHH0000000VS5489BTVU989P58",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": false,
-      "opponent": "SV Hansa Scholven"
-    },
-    {
       "id": "031RJ85QIC000000VS5489BTVTPHHFPR",
       "date": "2026-10-16T17:30",
       "ageClass": null,
@@ -1140,23 +1038,6 @@
       "teamName": "E3-Jugend",
       "isHome": false,
       "opponent": "FC Leusberg"
-    },
-    {
-      "id": "031RH35JTS000000VS5489BUVVE0O1R6",
-      "date": "2026-10-17T13:30",
-      "ageClass": null,
-      "competition": "Kreisliga C",
-      "home": "SW Röllinghausen 2",
-      "homeId": "027MPPDM5O000000VS5489B1VTUKARPV",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "url": "https://www.fussball.de/spiel/sw-roellinghausen-2-djk-spvgg-07-herten/-/spiel/031RH35JTS000000VS5489BUVVE0O1R6",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": false,
-      "opponent": "SW Röllinghausen 2"
     },
     {
       "id": "031U68PKU0000000VS5489BUVSORQI22",
@@ -1463,23 +1344,6 @@
       "teamName": "B-Jugend",
       "isHome": true,
       "opponent": "SC Hassel"
-    },
-    {
-      "id": "032H93NN24000000VS5489BUVSGKI48U",
-      "date": "2026-10-28T16:30",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "SV Westerholt",
-      "homeId": "011MIBR3QK000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten 1",
-      "awayId": "011MIDFOMK000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/sv-westerholt-djk-spvgg-herten-1/-/spiel/032H93NN24000000VS5489BUVSGKI48U",
-      "hasScore": false,
-      "flag": "o.E.",
-      "team": "f1",
-      "teamName": "F1-Jugend",
-      "isHome": false,
-      "opponent": "SV Westerholt"
     },
     {
       "id": "032GU9UGI0000000VS5489BTVU989P58",
@@ -4542,6 +4406,23 @@
       "opponent": "SV Fortuna Freudenberg II"
     },
     {
+      "id": "031U68PNCO000000VS5489BUVSORQI22",
+      "date": "2027-03-06T13:30",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "SG Hillen 7er",
+      "homeId": "031CS4DOPK000000VS5489BSVU7CJV8J",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02PVSA03SK000000VS5489B1VTF0A3SN",
+      "url": "https://www.fussball.de/spiel/sg-hillen-7er-djk-spvgg-07-herten/-/spiel/031U68PNCO000000VS5489BUVSORQI22",
+      "hasScore": true,
+      "flag": null,
+      "team": "u13",
+      "teamName": "U13-Juniorinnen",
+      "isHome": false,
+      "opponent": "SG Hillen 7er"
+    },
+    {
       "id": "031U64QB2S000000VS5489BUVSORQI22",
       "date": "2027-03-06T15:00",
       "ageClass": null,
@@ -4693,6 +4574,23 @@
       "teamName": "Frauen I",
       "isHome": false,
       "opponent": "SpVgg Horsthausen"
+    },
+    {
+      "id": "031U64QBJO000000VS5489BUVSORQI22",
+      "date": "2027-03-20T12:00",
+      "ageClass": null,
+      "competition": "Kreisliga A",
+      "home": "1. FFC Recklinghausen wC zg.",
+      "homeId": "011MI9QT4S000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02TL40RILK000000VS5489BSVSKABKDB",
+      "url": "https://www.fussball.de/spiel/1-ffc-recklinghausen-wc-djk-spvgg-07-herten/-/spiel/031U64QBJO000000VS5489BUVSORQI22",
+      "hasScore": false,
+      "flag": "Nichtantritt HEIM",
+      "team": "u15",
+      "teamName": "U15-Juniorinnen",
+      "isHome": false,
+      "opponent": "1. FFC Recklinghausen wC zg."
     },
     {
       "id": "031J8JCM9O000000VS5489BTVSRD0UH9",
