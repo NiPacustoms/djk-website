@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:50:27.503Z",
+  "updated": "2026-12-20T10:49:56.248Z",
   "source": "fussball.de",
   "games": [
     {
@@ -4032,6 +4032,23 @@
       "opponent": "Vogelheimer SV"
     },
     {
+      "id": "0332G75DU4000000VS5489BUVVI69V28",
+      "date": "2027-01-31T15:00",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "FC 26 Erkenschwick",
+      "homeId": "011MIAS5DO000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/fc-26-erkenschwick-djk-spvgg-herten/-/spiel/0332G75DU4000000VS5489BUVVI69V28",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": false,
+      "opponent": "FC 26 Erkenschwick"
+    },
+    {
       "id": "032OUFV9UO000000VS5489BTVSIO88SN",
       "date": "2027-02-06T13:30",
       "ageClass": null,
@@ -4166,23 +4183,6 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": false,
       "opponent": "SC Marl-Hamm II"
-    },
-    {
-      "id": "031JTN44FG000000VS5489BUVVKNMR0J",
-      "date": "2027-02-14T15:00",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "DJK SV GW Erkenschwick",
-      "homeId": "011MIB5G3G000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-sv-gw-erkenschwick-djk-spvgg-herten/-/spiel/031JTN44FG000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "DJK SV GW Erkenschwick"
     },
     {
       "id": "032UCUMTAC000000VS5489BUVSA3K24A",
