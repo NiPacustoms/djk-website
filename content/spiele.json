@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:58:10.172Z",
+  "updated": "2026-12-21T23:01:08.658Z",
   "source": "fussball.de",
   "games": [
     {
@@ -1333,17 +1333,17 @@
       "date": "2026-10-28T18:00",
       "ageClass": null,
       "competition": "Kreisfreundschaftsspiele",
-      "home": "Viktoria Resse",
+      "home": "Viktoria Resse 9'er",
       "homeId": "03187TPIKC000000VS5489BSVSCPI5U4",
       "away": "DJK Spvgg. 07 Herten",
       "awayId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "url": "https://www.fussball.de/spiel/viktoria-resse-djk-spvgg-07-herten/-/spiel/032GU9UGI0000000VS5489BTVU989P58",
+      "url": "https://www.fussball.de/spiel/viktoria-resse-9%27er-djk-spvgg-07-herten/-/spiel/032GU9UGI0000000VS5489BTVU989P58",
       "hasScore": true,
       "flag": null,
       "team": "b",
       "teamName": "B-Jugend",
       "isHome": false,
-      "opponent": "Viktoria Resse"
+      "opponent": "Viktoria Resse 9'er"
     },
     {
       "id": "032FUUU1A0000000VS5489BUVSGKI48U",
