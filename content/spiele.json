@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:42:10.345Z",
+  "updated": "2026-12-22T21:27:53.304Z",
   "source": "fussball.de",
   "games": [
     {
@@ -829,7 +829,7 @@
       "awayId": "01SOVJ9TFC000000VS548984VVFI3UG1",
       "url": "https://www.fussball.de/spiel/djk-spvgg-herten-sus-hervest-dorsten-i/-/spiel/031RJ85QCC000000VS5489BTVTPHHFPR",
       "hasScore": false,
-      "flag": "Absetzung",
+      "flag": "W",
       "team": "e1",
       "teamName": "E1-Jugend",
       "isHome": true,
@@ -982,7 +982,7 @@
       "awayId": "011MICSFPS000000VTVG0001VTR8C1K7",
       "url": "https://www.fussball.de/spiel/sg-borken-iii-djk-spvgg-herten/-/spiel/031RJ85QIC000000VS5489BTVTPHHFPR",
       "hasScore": false,
-      "flag": "Absetzung",
+      "flag": "W",
       "team": "e1",
       "teamName": "E1-Jugend",
       "isHome": false,
@@ -1594,7 +1594,7 @@
       "awayId": "01HOQNK34G000000VV0AG80NVU2E07VU",
       "url": "https://www.fussball.de/spiel/djk-spvgg-herten-1-sc-bw-wulfen-2/-/spiel/031RJ85QQC000000VS5489BTVTPHHFPR",
       "hasScore": false,
-      "flag": "Absetzung",
+      "flag": "W",
       "team": "e1",
       "teamName": "E1-Jugend",
       "isHome": true,
