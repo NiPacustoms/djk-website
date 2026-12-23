@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:27:53.304Z",
+  "updated": "2026-12-23T12:18:40.798Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3675,6 +3675,23 @@
       "opponent": "SV Rhenania Hamborn"
     },
     {
+      "id": "0333D239JO000000VS5489BUVVI69V28",
+      "date": "2027-01-16T13:30",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "away": "VfB Waltrop 3",
+      "awayId": "01DMAH63IS000000VV0AG80NVSQ3PCMQ",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-vfb-waltrop-3/-/spiel/0333D239JO000000VS5489BUVVI69V28",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": true,
+      "opponent": "VfB Waltrop 3"
+    },
+    {
       "id": "032ULM9EMC000000VS5489BTVVR6862L",
       "date": "2027-01-17T09:00",
       "ageClass": null,
@@ -4015,23 +4032,6 @@
       "opponent": "SC Schaffrath 59 e.V."
     },
     {
-      "id": "032VSD3F34000000VS5489BTVV2QLM6T",
-      "date": "2027-01-30T12:00",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "away": "SW Röllinghausen 4",
-      "awayId": "0318RPLLN8000000VS5489BRVVNAT1LG",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sw-roellinghausen-4/-/spiel/032VSD3F34000000VS5489BTVV2QLM6T",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": true,
-      "opponent": "SW Röllinghausen 4"
-    },
-    {
       "id": "032TJ441DO000000VS5489BTVV1E3JJR",
       "date": "2027-01-30T12:20",
       "ageClass": null,
@@ -4185,6 +4185,23 @@
       "opponent": "BWW Langenbochum E3"
     },
     {
+      "id": "032VSD3F34000000VS5489BTVV2QLM6T",
+      "date": "2027-02-13T13:30",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "away": "SW Röllinghausen 4",
+      "awayId": "0318RPLLN8000000VS5489BRVVNAT1LG",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sw-roellinghausen-4/-/spiel/032VSD3F34000000VS5489BTVV2QLM6T",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": true,
+      "opponent": "SW Röllinghausen 4"
+    },
+    {
       "id": "032OTURF6S000000VS5489BTVSIO88SN",
       "date": "2027-02-13T15:00",
       "ageClass": null,
@@ -4302,6 +4319,23 @@
       "teamName": "U13-Juniorinnen",
       "isHome": true,
       "opponent": "LFC Laer"
+    },
+    {
+      "id": "0333D2ITKG000000VS5489BUVVI69V28",
+      "date": "2027-02-20T13:30",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "away": "Eintracht Erle II",
+      "awayId": "011MIBSO5G000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-eintracht-erle-ii/-/spiel/0333D2ITKG000000VS5489BUVVI69V28",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": true,
+      "opponent": "Eintracht Erle II"
     },
     {
       "id": "031J8JCPBS000000VS5489BTVSRD0UH9",
