@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:19:59.944Z",
+  "updated": "2026-12-24T12:27:14.509Z",
   "source": "fussball.de",
   "games": [
     {
@@ -4098,6 +4098,23 @@
       "teamName": "1. Herrenmannschaft",
       "isHome": false,
       "opponent": "FC 26 Erkenschwick"
+    },
+    {
+      "id": "0333NT7528000000VS5489BUVVI69V28",
+      "date": "2027-02-06T11:00",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MICSFPS000000VTVG0001VTR8C1K7",
+      "away": "SF Stuckenbusch-Hochlarmark 3",
+      "awayId": "031D1IUHP0000000VS5489BSVU7CJV8J",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-sf-stuckenbusch-hochlarmark-3/-/spiel/0333NT7528000000VS5489BUVVI69V28",
+      "hasScore": true,
+      "flag": null,
+      "team": "e1",
+      "teamName": "E1-Jugend",
+      "isHome": true,
+      "opponent": "SF Stuckenbusch-Hochlarmark 3"
     },
     {
       "id": "032OUFV9UO000000VS5489BTVSIO88SN",
