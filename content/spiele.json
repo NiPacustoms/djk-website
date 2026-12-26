@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:41:06.056Z",
+  "updated": "2026-12-26T20:07:58.459Z",
   "source": "fussball.de",
   "games": [
     {
@@ -547,23 +547,6 @@
       "opponent": "TV Brechten II"
     },
     {
-      "id": "031JTN3VAG000000VS5489BUVVKNMR0J",
-      "date": "2026-09-27T15:15",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "DJK Spvgg. Herten",
-      "homeId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "away": "SuS Bertlich",
-      "awayId": "011MIC7K28000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-sus-bertlich/-/spiel/031JTN3VAG000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": true,
-      "opponent": "SuS Bertlich"
-    },
-    {
       "id": "031GB43IF0000000VS5489BTVVG7L386",
       "date": "2026-09-27T15:30",
       "ageClass": null,
@@ -664,23 +647,6 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": false,
       "opponent": "SV Bossendorf II"
-    },
-    {
-      "id": "031JTN3V3O000000VS5489BUVVKNMR0J",
-      "date": "2026-10-04T13:15",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "BW Westf. Langenbochum II",
-      "homeId": "01A8LU3FB8000000VV0AG811VVR915Q9",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/bw-westf-langenbochum-ii-djk-spvgg-herten/-/spiel/031JTN3V3O000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "BW Westf. Langenbochum II"
     },
     {
       "id": "031GB43I2O000000VS5489BTVVG7L386",
@@ -938,23 +904,6 @@
       "opponent": "SV Waldesrand Linden"
     },
     {
-      "id": "031JTN3U7K000000VS5489BUVVKNMR0J",
-      "date": "2026-10-11T15:15",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "DJK Spvgg. Herten",
-      "homeId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "away": "SG Suderwich II",
-      "awayId": "011MICL22G000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-sg-suderwich-ii/-/spiel/031JTN3U7K000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": true,
-      "opponent": "SG Suderwich II"
-    },
-    {
       "id": "031RJAEMR8000000VS5489BTVTPHHFPR",
       "date": "2026-10-15T17:30",
       "ageClass": null,
@@ -1142,23 +1091,6 @@
       "opponent": "SV Germania Salchendorf"
     },
     {
-      "id": "031JTN3TTG000000VS5489BUVVKNMR0J",
-      "date": "2026-10-18T15:15",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "TuS 05 Sinsen",
-      "homeId": "011MIAS1A8000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/tus-05-sinsen-djk-spvgg-herten/-/spiel/031JTN3TTG000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "TuS 05 Sinsen"
-    },
-    {
       "id": "031R0UI5M4000000VS5489BUVVE0O1R6",
       "date": "2026-10-21T18:00",
       "ageClass": null,
@@ -1278,23 +1210,6 @@
       "opponent": "FC Bor. Dröschede"
     },
     {
-      "id": "031JTN3T7S000000VS5489BUVVKNMR0J",
-      "date": "2026-10-25T15:15",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "DJK Spvgg. Herten",
-      "homeId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "away": "SV Westerholt",
-      "awayId": "011MIAIJT8000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-sv-westerholt/-/spiel/031JTN3T7S000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": true,
-      "opponent": "SV Westerholt"
-    },
-    {
       "id": "031J8JCCQ8000000VS5489BTVSRD0UH9",
       "date": "2026-10-25T17:15",
       "ageClass": null,
@@ -1344,23 +1259,6 @@
       "teamName": "B-Jugend",
       "isHome": false,
       "opponent": "Viktoria Resse 9'er"
-    },
-    {
-      "id": "032FUUU1A0000000VS5489BUVSGKI48U",
-      "date": "2026-10-29T19:45",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "SpVg. Westfalia Buer",
-      "homeId": "011MIE05IG000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/spvg-westfalia-buer-djk-spvgg-herten/-/spiel/032FUUU1A0000000VS5489BUVSGKI48U",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "SpVg. Westfalia Buer"
     },
     {
       "id": "032BAP2FVC000000VS5489BUVV5V31CI",
@@ -1701,23 +1599,6 @@
       "teamName": "C2-Jugend",
       "isHome": false,
       "opponent": "TuS Sythen 2"
-    },
-    {
-      "id": "031JTN3SPK000000VS5489BUVVKNMR0J",
-      "date": "2026-11-08T13:00",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "SV Hochlar 28 II",
-      "homeId": "012SNR8QI8000000VV0AG811VVMSC00G",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/sv-hochlar-28-ii-djk-spvgg-herten/-/spiel/031JTN3SPK000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "SV Hochlar 28 II"
     },
     {
       "id": "031GB43H54000000VS5489BTVVG7L386",
@@ -2092,23 +1973,6 @@
       "teamName": "Frauen I",
       "isHome": true,
       "opponent": "SC Drolshagen"
-    },
-    {
-      "id": "031JTN3S90000000VS5489BUVVKNMR0J",
-      "date": "2026-11-15T15:30",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "FC Leusberg",
-      "homeId": "011MIF53P0000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/fc-leusberg-djk-spvgg-herten/-/spiel/031JTN3S90000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "FC Leusberg"
     },
     {
       "id": "031J8JCC7C000000VS5489BTVSRD0UH9",
@@ -3420,6 +3284,40 @@
       "opponent": "SV Vestia Disteln"
     },
     {
+      "id": "032VJRKAV4000000VS5489BUVVBS2TP8",
+      "date": "2026-12-26T17:45",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "BW Westf. Langenbochum",
+      "homeId": "01A4OV26GK000000VV0AG80NVV866B7J",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/bw-westf-langenbochum-djk-spvgg-herten/-/spiel/032VJRKAV4000000VS5489BUVVBS2TP8",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": false,
+      "opponent": "BW Westf. Langenbochum"
+    },
+    {
+      "id": "032VJRKB6K000000VS5489BUVVBS2TP8",
+      "date": "2026-12-26T18:00",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "SV Westerholt",
+      "homeId": "011MIAIJT8000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/sv-westerholt-djk-spvgg-herten/-/spiel/032VJRKB6K000000VS5489BUVVBS2TP8",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": false,
+      "opponent": "SV Westerholt"
+    },
+    {
       "id": "032PQEOL24000000VS5489BTVSIO88SN",
       "date": "2026-12-30T14:00",
       "ageClass": null,
@@ -4389,6 +4287,23 @@
       "opponent": "SC Marl-Hamm II"
     },
     {
+      "id": "031JTN44FG000000VS5489BUVVKNMR0J",
+      "date": "2027-02-14T15:00",
+      "ageClass": null,
+      "competition": "Kreisliga B",
+      "home": "DJK SV GW Erkenschwick",
+      "homeId": "011MIB5G3G000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/djk-sv-gw-erkenschwick-djk-spvgg-herten/-/spiel/031JTN44FG000000VS5489BUVVKNMR0J",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": false,
+      "opponent": "DJK SV GW Erkenschwick"
+    },
+    {
       "id": "032UCUMTAC000000VS5489BUVSA3K24A",
       "date": "2027-02-14T15:15",
       "ageClass": null,
@@ -4559,74 +4474,6 @@
       "opponent": "GW Hausdülmen"
     },
     {
-      "id": "0333FPU1N0000000VS5489BTVUE3G84H",
-      "date": "2027-02-21T16:31",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "FC 96 Recklinghausen 3",
-      "homeId": "031D7258E0000000VS5489BRVTPI24NQ",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "url": "https://www.fussball.de/spiel/fc-96-recklinghausen-3-djk-spvgg-07-herten/-/spiel/0333FPU1N0000000VS5489BTVUE3G84H",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": false,
-      "opponent": "FC 96 Recklinghausen 3"
-    },
-    {
-      "id": "0333FPU1OS000000VS5489BTVUE3G84H",
-      "date": "2027-02-21T17:04",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "away": "SC Marl-Hamm 46/​79",
-      "awayId": "02M7PPARQK000000VS5489B1VT732LUQ",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sc-marl-hamm-46-79/-/spiel/0333FPU1OS000000VS5489BTVUE3G84H",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": true,
-      "opponent": "SC Marl-Hamm 46/​79"
-    },
-    {
-      "id": "0333FPU1QO000000VS5489BTVUE3G84H",
-      "date": "2027-02-21T17:37",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "DJK Spvgg. 07 Herten",
-      "homeId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "away": "FC Marl 2",
-      "awayId": "02Q0IU8L0S000000VS5489B2VTB2M2VN",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-fc-marl-2/-/spiel/0333FPU1QO000000VS5489BTVUE3G84H",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": true,
-      "opponent": "FC Marl 2"
-    },
-    {
-      "id": "0333FPU1S4000000VS5489BTVUE3G84H",
-      "date": "2027-02-21T17:59",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "SG Hillen I",
-      "homeId": "011MIB5OMK000000VTVG0001VTR8C1K7",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
-      "url": "https://www.fussball.de/spiel/sg-hillen-i-djk-spvgg-07-herten/-/spiel/0333FPU1S4000000VS5489BTVUE3G84H",
-      "hasScore": true,
-      "flag": null,
-      "team": "d1",
-      "teamName": "D1-Jugend",
-      "isHome": false,
-      "opponent": "SG Hillen I"
-    },
-    {
       "id": "032QN338KC000000VS5489BUVU5G371E",
       "date": "2027-02-27T11:00",
       "ageClass": null,
@@ -4693,6 +4540,23 @@
       "teamName": "Frauen III",
       "isHome": false,
       "opponent": "SV Schermbeck"
+    },
+    {
+      "id": "031JTN4FDO000000VS5489BUVVKNMR0J",
+      "date": "2027-02-28T15:00",
+      "ageClass": null,
+      "competition": "Kreisliga B",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "away": "SuS Hervest-Dorsten",
+      "awayId": "011MIDAKK0000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-sus-hervest-dorsten/-/spiel/031JTN4FDO000000VS5489BUVVKNMR0J",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": true,
+      "opponent": "SuS Hervest-Dorsten"
     },
     {
       "id": "031GB43GTO000000VS5489BTVVG7L386",
@@ -4763,6 +4627,23 @@
       "opponent": "VfB Hüls"
     },
     {
+      "id": "031JTN4E1G000000VS5489BUVVKNMR0J",
+      "date": "2027-03-07T15:00",
+      "ageClass": null,
+      "competition": "Kreisliga B",
+      "home": "DJK Germania Lenkerbeck",
+      "homeId": "011MI9U55C000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/djk-germania-lenkerbeck-djk-spvgg-herten/-/spiel/031JTN4E1G000000VS5489BUVVKNMR0J",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": false,
+      "opponent": "DJK Germania Lenkerbeck"
+    },
+    {
       "id": "031GB43OR4000000VS5489BTVVG7L386",
       "date": "2027-03-07T15:15",
       "ageClass": null,
@@ -4829,6 +4710,23 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": true,
       "opponent": "SC Herten II"
+    },
+    {
+      "id": "031JTN4DD0000000VS5489BUVVKNMR0J",
+      "date": "2027-03-14T15:00",
+      "ageClass": null,
+      "competition": "Kreisliga B",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "away": "TSV Westerholt",
+      "awayId": "02M6JRH6GC000000VS5489B2VUHJA7LU",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-tsv-westerholt/-/spiel/031JTN4DD0000000VS5489BUVVKNMR0J",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": true,
+      "opponent": "TSV Westerholt"
     },
     {
       "id": "031J8JCN28000000VS5489BTVSRD0UH9",
@@ -4916,6 +4814,23 @@
       "opponent": "SV Titania Erkenschwick"
     },
     {
+      "id": "031JTN4CAO000000VS5489BUVVKNMR0J",
+      "date": "2027-03-21T13:00",
+      "ageClass": null,
+      "competition": "Kreisliga B",
+      "home": "SW Röllinghausen II",
+      "homeId": "011MIBN240000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/sw-roellinghausen-ii-djk-spvgg-herten/-/spiel/031JTN4CAO000000VS5489BUVVKNMR0J",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": false,
+      "opponent": "SW Röllinghausen II"
+    },
+    {
       "id": "031JR2DNTG000000VS5489BUVVKNMR0J",
       "date": "2027-03-21T13:00",
       "ageClass": null,
@@ -4982,6 +4897,23 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": true,
       "opponent": "FC RW Dorsten II"
+    },
+    {
+      "id": "031JTN4C7C000000VS5489BUVVKNMR0J",
+      "date": "2027-04-04T15:00",
+      "ageClass": null,
+      "competition": "Kreisliga B",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "away": "ETG Recklinghausen",
+      "awayId": "02PS3KPG18000000VS5489B1VVQNIHJA",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-etg-recklinghausen/-/spiel/031JTN4C7C000000VS5489BUVVKNMR0J",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": true,
+      "opponent": "ETG Recklinghausen"
     },
     {
       "id": "031HRV31U8000000VS5489BTVSRD0UH9",
