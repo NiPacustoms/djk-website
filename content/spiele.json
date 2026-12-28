@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-27T20:40:20.689Z",
+  "updated": "2026-12-28T14:15:20.048Z",
   "source": "fussball.de",
   "games": [
-    {
-      "id": "2026-06-28T11:00-TuS Eichlinghofen - Kinderfestival-DJK Spvgg. 07 Herten",
-      "date": "2026-06-28T11:00",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "TuS Eichlinghofen - Kinderfestival",
-      "homeId": null,
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02PVSC93K4000000VS5489B1VTF0A3SN",
-      "url": null,
-      "hasScore": false,
-      "flag": "o.E.",
-      "team": "u9",
-      "teamName": "U9-Juniorinnen",
-      "isHome": false,
-      "opponent": "TuS Eichlinghofen - Kinderfestival"
-    },
     {
       "id": "031E2J8SH8000000VS5489BUVUR5FS5A",
       "date": "2026-07-13T19:00",
@@ -3930,6 +3913,23 @@
       "opponent": "SV Westerholt"
     },
     {
+      "id": "03353CN9SG000000VS5489BTVUE3G84H",
+      "date": "2027-01-10T15:30",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "SSC Recklinghausen",
+      "homeId": "011MI96ANC000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. Herten",
+      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "url": "https://www.fussball.de/spiel/ssc-recklinghausen-djk-spvgg-herten/-/spiel/03353CN9SG000000VS5489BTVUE3G84H",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": false,
+      "opponent": "SSC Recklinghausen"
+    },
+    {
       "id": "0332QKQC2G000000VS5489BTVUE3G84H",
       "date": "2027-01-10T15:40",
       "ageClass": null,
@@ -5271,23 +5271,6 @@
       "teamName": "Frauen I",
       "isHome": false,
       "opponent": "FC Fleckenberg/​Grafschaft"
-    },
-    {
-      "id": "031JTN4C7C000000VS5489BUVVKNMR0J",
-      "date": "2027-04-04T15:00",
-      "ageClass": null,
-      "competition": "Kreisliga B",
-      "home": "DJK Spvgg. Herten",
-      "homeId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "away": "ETG Recklinghausen",
-      "awayId": "02PS3KPG18000000VS5489B1VVQNIHJA",
-      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-etg-recklinghausen/-/spiel/031JTN4C7C000000VS5489BUVVKNMR0J",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": true,
-      "opponent": "ETG Recklinghausen"
     },
     {
       "id": "031HRV31U8000000VS5489BTVSRD0UH9",
