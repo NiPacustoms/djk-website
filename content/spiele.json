@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:31:10.544Z",
+  "updated": "2026-12-29T22:13:53.909Z",
   "source": "fussball.de",
   "games": [
     {
@@ -4489,6 +4489,23 @@
       "teamName": "1. Herrenmannschaft",
       "isHome": false,
       "opponent": "FC 26 Erkenschwick"
+    },
+    {
+      "id": "0335HIT39S000000VS5489BUVVI69V28",
+      "date": "2027-02-04T18:00",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "SpVgg Erle 1919",
+      "homeId": "011MIDAETK000000VTVG0001VTR8C1K7",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02EV3TDT3O000000VS5489B1VT0RKM5V",
+      "url": "https://www.fussball.de/spiel/spvgg-erle-1919-djk-spvgg-07-herten/-/spiel/0335HIT39S000000VS5489BUVVI69V28",
+      "hasScore": true,
+      "flag": null,
+      "team": "d1",
+      "teamName": "D1-Jugend",
+      "isHome": false,
+      "opponent": "SpVgg Erle 1919"
     },
     {
       "id": "0333NT7528000000VS5489BUVVI69V28",
