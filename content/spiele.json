@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:15:20.048Z",
+  "updated": "2026-12-29T00:38:22.953Z",
   "source": "fussball.de",
   "games": [
     {
@@ -4285,23 +4285,6 @@
       "teamName": "U11-Juniorinnen",
       "isHome": false,
       "opponent": "SV Titania Erkenschwick"
-    },
-    {
-      "id": "032I3JTRDO000000VS5489BTVU989P58",
-      "date": "2027-01-23T16:30",
-      "ageClass": null,
-      "competition": "Kreisfreundschaftsspiele",
-      "home": "VfB Börnig",
-      "homeId": "02LVROMFKG000000VS5489B1VVVHS1D7",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "url": "https://www.fussball.de/spiel/vfb-boernig-djk-spvgg-07-herten/-/spiel/032I3JTRDO000000VS5489BTVU989P58",
-      "hasScore": true,
-      "flag": null,
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": false,
-      "opponent": "VfB Börnig"
     },
     {
       "id": "032VIRJCE0000000VS5489BTVV2QLM6T",
