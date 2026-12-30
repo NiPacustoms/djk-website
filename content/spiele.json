@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:13:53.909Z",
+  "updated": "2026-12-30T12:50:25.669Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3981,6 +3981,40 @@
       "opponent": "Team 8 (PH)"
     },
     {
+      "id": "0335N27898000000VS5489BTVUE3G84H",
+      "date": "2027-01-16T09:11",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "away": "VfL Grafenwald 9'er",
+      "awayId": "031A9U3MKG000000VS5489BRVVNAT1LG",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-vfl-grafenwald-9%27er/-/spiel/0335N27898000000VS5489BTVUE3G84H",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": true,
+      "opponent": "VfL Grafenwald 9'er"
+    },
+    {
+      "id": "0335N278AC000000VS5489BTVUE3G84H",
+      "date": "2027-01-16T09:44",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "away": "SV Blau Weiß Börnig",
+      "awayId": "02THI87VKK000000VS5489BRVU522QNF",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sv-blau-weiss-boernig/-/spiel/0335N278AC000000VS5489BTVUE3G84H",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": true,
+      "opponent": "SV Blau Weiß Börnig"
+    },
+    {
       "id": "03346U00OO000000VS5489BTVUE3G84H",
       "date": "2027-01-16T10:00",
       "ageClass": null,
@@ -3996,6 +4030,23 @@
       "teamName": "U9-Juniorinnen",
       "isHome": false,
       "opponent": "Tura Pohlhausen"
+    },
+    {
+      "id": "0335N278CG000000VS5489BTVUE3G84H",
+      "date": "2027-01-16T10:39",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "Viktoria Resse 9'er",
+      "homeId": "03187TPIKC000000VS5489BSVSCPI5U4",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "url": "https://www.fussball.de/spiel/viktoria-resse-9%27er-djk-spvgg-07-herten/-/spiel/0335N278CG000000VS5489BTVUE3G84H",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": false,
+      "opponent": "Viktoria Resse 9'er"
     },
     {
       "id": "03346U00RO000000VS5489BTVUE3G84H",
@@ -4015,6 +4066,23 @@
       "opponent": "SV Wersten 04 MU9"
     },
     {
+      "id": "0335N278F4000000VS5489BTVUE3G84H",
+      "date": "2027-01-16T11:34",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "away": "JSG Esens II/​Dornum II",
+      "awayId": "02PDQ4HL68000000VS5489B2VVTCN70F",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-jsg-esens-ii-dornum-ii/-/spiel/0335N278F4000000VS5489BTVUE3G84H",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": true,
+      "opponent": "JSG Esens II/​Dornum II"
+    },
+    {
       "id": "03346U00TK000000VS5489BTVUE3G84H",
       "date": "2027-01-16T11:52",
       "ageClass": null,
@@ -4030,6 +4098,23 @@
       "teamName": "U9-Juniorinnen",
       "isHome": true,
       "opponent": "S.C. Köln-Brück 07 e.V. (EM)"
+    },
+    {
+      "id": "0335N278HO000000VS5489BTVUE3G84H",
+      "date": "2027-01-16T12:29",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "SV Teutonia Überruhr 1920",
+      "homeId": "031B5UFH1S000000VS5489BRVVNAT1LG",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "url": "https://www.fussball.de/spiel/sv-teutonia-ueberruhr-1920-djk-spvgg-07-herten/-/spiel/0335N278HO000000VS5489BTVUE3G84H",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": false,
+      "opponent": "SV Teutonia Überruhr 1920"
     },
     {
       "id": "03346U00V4000000VS5489BTVUE3G84H",
@@ -4066,6 +4151,23 @@
       "opponent": "Tuspo Richrath U9-M"
     },
     {
+      "id": "0335N278JO000000VS5489BTVUE3G84H",
+      "date": "2027-01-16T13:13",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "DJK Spvgg. 07 Herten",
+      "homeId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "away": "Sickingmühler SV 1",
+      "awayId": "02OJHV49I0000000VS5489B2VT5IJB9O",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-07-herten-sickingmuehler-sv-1/-/spiel/0335N278JO000000VS5489BTVUE3G84H",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": true,
+      "opponent": "Sickingmühler SV 1"
+    },
+    {
       "id": "0333D239JO000000VS5489BUVVI69V28",
       "date": "2027-01-16T13:30",
       "ageClass": null,
@@ -4081,6 +4183,23 @@
       "teamName": "D1-Jugend",
       "isHome": true,
       "opponent": "VfB Waltrop 3"
+    },
+    {
+      "id": "0335N278LG000000VS5489BTVUE3G84H",
+      "date": "2027-01-16T13:46",
+      "ageClass": null,
+      "competition": "Vereinsturnier",
+      "home": "SV Bochum-Vöde",
+      "homeId": "02IKC9FC4G000000VS5489B2VVQ9C6A6",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "url": "https://www.fussball.de/spiel/sv-bochum-voede-djk-spvgg-07-herten/-/spiel/0335N278LG000000VS5489BTVUE3G84H",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": false,
+      "opponent": "SV Bochum-Vöde"
     },
     {
       "id": "2027-01-16T14:15-FC 96 Recklinghausen - Kinderfestival-DJK Spvgg. Herten 3",
