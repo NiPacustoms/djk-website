@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:50:11.889Z",
+  "updated": "2026-12-31T13:05:44.848Z",
   "source": "fussball.de",
   "games": [
     {
@@ -3080,23 +3080,6 @@
       "opponent": "TuS Eving Lindenhorst II"
     },
     {
-      "id": "032RRTLJBK000000VS5489BUVT9QCK2K",
-      "date": "2026-12-26T13:15",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "TSV Westerholt",
-      "homeId": "02M6JRH6GC000000VS5489B2VUHJA7LU",
-      "away": "DJK Spvgg. Herten",
-      "awayId": "011MI9HS44000000VTVG0001VTR8C1K7",
-      "url": "https://www.fussball.de/spiel/tsv-westerholt-djk-spvgg-herten/-/spiel/032RRTLJBK000000VS5489BUVT9QCK2K",
-      "hasScore": true,
-      "flag": null,
-      "team": "1-herrenmannschaft",
-      "teamName": "1. Herrenmannschaft",
-      "isHome": false,
-      "opponent": "TSV Westerholt"
-    },
-    {
       "id": "032RRTLJCS000000VS5489BUVT9QCK2K",
       "date": "2026-12-26T14:00",
       "ageClass": null,
@@ -3777,6 +3760,23 @@
       "opponent": "BWW Langenbochum D3"
     },
     {
+      "id": "0336303K9C000000VS5489BTVUE3G84H",
+      "date": "2027-01-09T16:30",
+      "ageClass": null,
+      "competition": "Kreisfreundschaftsspiele",
+      "home": "VfB Börnig",
+      "homeId": "02LVROMFKG000000VS5489B1VVVHS1D7",
+      "away": "DJK Spvgg. 07 Herten",
+      "awayId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
+      "url": "https://www.fussball.de/spiel/vfb-boernig-djk-spvgg-07-herten/-/spiel/0336303K9C000000VS5489BTVUE3G84H",
+      "hasScore": true,
+      "flag": null,
+      "team": "b",
+      "teamName": "B-Jugend",
+      "isHome": false,
+      "opponent": "VfB Börnig"
+    },
+    {
       "id": "0331UUHQUC000000VS5489BUVVI69V28",
       "date": "2027-01-10T09:12",
       "ageClass": null,
@@ -4268,23 +4268,6 @@
       "teamName": "D1-Jugend",
       "isHome": true,
       "opponent": "VfB Waltrop 3"
-    },
-    {
-      "id": "0335N278LG000000VS5489BTVUE3G84H",
-      "date": "2027-01-16T13:46",
-      "ageClass": null,
-      "competition": "Vereinsturnier",
-      "home": "SV Bochum-Vöde",
-      "homeId": "02IKC9FC4G000000VS5489B2VVQ9C6A6",
-      "away": "DJK Spvgg. 07 Herten",
-      "awayId": "02VJ83SDI8000000VS5489BSVSKQNNOC",
-      "url": "https://www.fussball.de/spiel/sv-bochum-voede-djk-spvgg-07-herten/-/spiel/0335N278LG000000VS5489BTVUE3G84H",
-      "hasScore": true,
-      "flag": null,
-      "team": "b",
-      "teamName": "B-Jugend",
-      "isHome": false,
-      "opponent": "SV Bochum-Vöde"
     },
     {
       "id": "2027-01-16T14:15-FC 96 Recklinghausen - Kinderfestival-DJK Spvgg. Herten 3",
@@ -5594,6 +5577,23 @@
       "teamName": "2. Herrenmannschaft",
       "isHome": true,
       "opponent": "SV Bossendorf II"
+    },
+    {
+      "id": "031JTN4A48000000VS5489BUVVKNMR0J",
+      "date": "2027-04-18T15:00",
+      "ageClass": null,
+      "competition": "Kreisliga B",
+      "home": "DJK Spvgg. Herten",
+      "homeId": "011MI9HS44000000VTVG0001VTR8C1K7",
+      "away": "BW Westf. Langenbochum II",
+      "awayId": "01A8LU3FB8000000VV0AG811VVR915Q9",
+      "url": "https://www.fussball.de/spiel/djk-spvgg-herten-bw-westf-langenbochum-ii/-/spiel/031JTN4A48000000VS5489BUVVKNMR0J",
+      "hasScore": true,
+      "flag": null,
+      "team": "1-herrenmannschaft",
+      "teamName": "1. Herrenmannschaft",
+      "isHome": true,
+      "opponent": "BW Westf. Langenbochum II"
     }
   ]
 }
